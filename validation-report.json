@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T20:50:54.886337+00:00",
+  "checked_at": "2026-12-01T19:05:49.467779+00:00",
   "validation": {
     "mode": "decode",
     "decode_seconds": 4.0,
@@ -8,12 +8,12 @@
   "summary": {
     "source_entries": 719,
     "channel_groups": 300,
-    "distinct_checks": 377,
-    "output_channels": 235,
-    "video_decoded": 218,
+    "distinct_checks": 378,
+    "output_channels": 232,
+    "video_decoded": 215,
     "reachability_only": 0,
     "geo_retained": 17,
-    "dropped_groups": 64,
+    "dropped_groups": 67,
     "duplicate_stream_groups": 2,
     "failed_sources": 0
   },
@@ -359,7 +359,7 @@
       "url": "https://iptv-org.github.io/iptv/countries/us.m3u",
       "status": "loaded",
       "entries": 16,
-      "filtered_out": 1501,
+      "filtered_out": 1503,
       "warnings": []
     },
     {
@@ -367,7 +367,7 @@
       "url": "https://iptv-org.github.io/iptv/countries/uk.m3u",
       "status": "loaded",
       "entries": 9,
-      "filtered_out": 292,
+      "filtered_out": 293,
       "warnings": []
     },
     {
@@ -440,6 +440,156 @@
   ],
   "channels": [
     {
+      "channel": "id:sozcutv.tr",
+      "name": "Sözcü TV (1080p)",
+      "status": "video_decoded",
+      "selected_url": "https://mehmet-oner.github.io/iptvs/streams/sozcu-1080.m3u8",
+      "selected_source": "Sözcü TV — official YouTube live",
+      "selected_streams": [
+        {
+          "url": "https://mehmet-oner.github.io/iptvs/streams/sozcu-1080.m3u8",
+          "source": "Sözcü TV — official YouTube live"
+        },
+        {
+          "url": "https://mehmet-oner.github.io/iptvs/streams/sozcu-720.m3u8",
+          "source": "Sözcü TV — official YouTube live"
+        }
+      ],
+      "candidates": [
+        {
+          "source": "Sözcü TV — official YouTube live",
+          "url": "https://mehmet-oner.github.io/iptvs/streams/sozcu-1080.m3u8",
+          "status": "video_decoded",
+          "reason": "Decoded video and available audio",
+          "media": {
+            "frames": 120,
+            "decoded_seconds": 4.0,
+            "video_codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "audio_codec": "aac"
+          },
+          "freshness": {
+            "status": "recent",
+            "latest_segment_end": "2026-12-01T19:02:05.181000+00:00",
+            "age_seconds": 3.0,
+            "progress": {
+              "status": "advancing",
+              "observation_seconds": 7.5,
+              "initial_sequence": 4596217,
+              "final_sequence": 4596218
+            }
+          }
+        },
+        {
+          "source": "Sözcü TV — official YouTube live",
+          "url": "https://mehmet-oner.github.io/iptvs/streams/sozcu-720.m3u8",
+          "status": "video_decoded",
+          "reason": "Decoded video and available audio",
+          "media": {
+            "frames": 120,
+            "decoded_seconds": 4.0,
+            "video_codec": "h264",
+            "width": 1280,
+            "height": 720,
+            "audio_codec": "aac"
+          },
+          "freshness": {
+            "status": "recent",
+            "latest_segment_end": "2026-12-01T19:02:05.181000+00:00",
+            "age_seconds": 3.0,
+            "progress": {
+              "status": "advancing",
+              "observation_seconds": 7.5,
+              "initial_sequence": 4596217,
+              "final_sequence": 4596218
+            }
+          }
+        },
+        {
+          "source": "iptv-org Turkey",
+          "url": "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8",
+          "status": "video_decoded",
+          "reason": "Decoded video and available audio",
+          "media": {
+            "frames": 99,
+            "decoded_seconds": 4.0,
+            "video_codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "audio_codec": "aac"
+          },
+          "freshness": {
+            "status": "recent",
+            "latest_segment_end": "2026-12-01T19:03:39.511000+00:00",
+            "age_seconds": 3.0,
+            "progress": {
+              "status": "advancing",
+              "observation_seconds": 9.0,
+              "initial_sequence": 408904,
+              "final_sequence": 408905
+            }
+          }
+        },
+        {
+          "source": "iptv-org Turkish language",
+          "url": "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8",
+          "status": "video_decoded",
+          "reason": "Decoded video and available audio",
+          "media": {
+            "frames": 99,
+            "decoded_seconds": 4.0,
+            "video_codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "audio_codec": "aac"
+          },
+          "freshness": {
+            "status": "recent",
+            "latest_segment_end": "2026-12-01T19:03:39.511000+00:00",
+            "age_seconds": 3.0,
+            "progress": {
+              "status": "advancing",
+              "observation_seconds": 9.0,
+              "initial_sequence": 408904,
+              "final_sequence": 408905
+            }
+          }
+        },
+        {
+          "source": "IPTV Nexus Turkish",
+          "url": "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8",
+          "status": "video_decoded",
+          "reason": "Decoded video and available audio",
+          "media": {
+            "frames": 99,
+            "decoded_seconds": 4.0,
+            "video_codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "audio_codec": "aac"
+          },
+          "freshness": {
+            "status": "recent",
+            "latest_segment_end": "2026-12-01T19:03:39.511000+00:00",
+            "age_seconds": 3.0,
+            "progress": {
+              "status": "advancing",
+              "observation_seconds": 9.0,
+              "initial_sequence": 408904,
+              "final_sequence": 408905
+            }
+          }
+        },
+        {
+          "source": "Sözcü TV — pinkisso",
+          "url": "https://raw.githubusercontent.com/pinkisso/mored/main/res/ytbe/szcytbe.m3u8",
+          "status": "unreachable",
+          "reason": "HTTPError: HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    {
       "channel": "id:number1dance.tr",
       "name": "Number1 Dance",
       "status": "video_decoded",
@@ -458,7 +608,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -476,7 +626,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -494,7 +644,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -512,7 +662,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -545,7 +695,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 99,
+            "frames": 100,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -558,8 +708,8 @@
             "progress": {
               "status": "advancing",
               "observation_seconds": 18.0,
-              "initial_sequence": 11353,
-              "final_sequence": 11355
+              "initial_sequence": 19353,
+              "final_sequence": 19355
             }
           }
         },
@@ -569,7 +719,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -582,8 +732,8 @@
             "progress": {
               "status": "advancing",
               "observation_seconds": 12.0,
-              "initial_sequence": 5490,
-              "final_sequence": 5493
+              "initial_sequence": 721,
+              "final_sequence": 723
             }
           }
         },
@@ -593,7 +743,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -606,8 +756,8 @@
             "progress": {
               "status": "advancing",
               "observation_seconds": 12.0,
-              "initial_sequence": 5490,
-              "final_sequence": 5493
+              "initial_sequence": 721,
+              "final_sequence": 723
             }
           }
         },
@@ -617,7 +767,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -630,8 +780,8 @@
             "progress": {
               "status": "advancing",
               "observation_seconds": 12.0,
-              "initial_sequence": 5490,
-              "final_sequence": 5493
+              "initial_sequence": 721,
+              "final_sequence": 723
             }
           }
         }
@@ -656,7 +806,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -669,8 +819,8 @@
             "progress": {
               "status": "advancing",
               "observation_seconds": 16.5,
-              "initial_sequence": 63101,
-              "final_sequence": 63102
+              "initial_sequence": 71109,
+              "final_sequence": 71111
             }
           }
         },
@@ -722,13 +872,13 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:47:18.329000+00:00",
-            "age_seconds": -1.4,
+            "latest_segment_end": "2026-12-01T19:02:07.183000+00:00",
+            "age_seconds": 1.1,
             "progress": {
               "status": "advancing",
-              "observation_seconds": 4.5,
-              "initial_sequence": 26747,
-              "final_sequence": 26749
+              "observation_seconds": 3,
+              "initial_sequence": 3341,
+              "final_sequence": 3343
             }
           }
         },
@@ -747,13 +897,13 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:47:18.329000+00:00",
-            "age_seconds": -1.4,
+            "latest_segment_end": "2026-12-01T19:02:07.183000+00:00",
+            "age_seconds": 1.1,
             "progress": {
               "status": "advancing",
-              "observation_seconds": 4.5,
-              "initial_sequence": 26747,
-              "final_sequence": 26749
+              "observation_seconds": 3,
+              "initial_sequence": 3341,
+              "final_sequence": 3343
             }
           }
         },
@@ -772,13 +922,13 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:47:18.329000+00:00",
-            "age_seconds": -1.4,
+            "latest_segment_end": "2026-12-01T19:02:07.183000+00:00",
+            "age_seconds": 1.1,
             "progress": {
               "status": "advancing",
-              "observation_seconds": 4.5,
-              "initial_sequence": 26747,
-              "final_sequence": 26749
+              "observation_seconds": 3,
+              "initial_sequence": 3341,
+              "final_sequence": 3343
             }
           }
         },
@@ -797,13 +947,13 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:47:18.329000+00:00",
-            "age_seconds": -1.4,
+            "latest_segment_end": "2026-12-01T19:02:07.183000+00:00",
+            "age_seconds": 1.1,
             "progress": {
               "status": "advancing",
-              "observation_seconds": 4.5,
-              "initial_sequence": 26747,
-              "final_sequence": 26749
+              "observation_seconds": 3,
+              "initial_sequence": 3341,
+              "final_sequence": 3343
             }
           }
         }
@@ -812,40 +962,110 @@
     {
       "channel": "id:kanald.tr",
       "name": "Kanal D",
-      "status": "dropped",
-      "selected_url": null,
-      "selected_source": null,
-      "selected_streams": [],
+      "status": "video_decoded",
+      "selected_url": "https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3",
+      "selected_source": "Kanal D — broadcaster CDN",
+      "selected_streams": [
+        {
+          "url": "https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3",
+          "source": "Kanal D — broadcaster CDN"
+        }
+      ],
       "candidates": [
         {
           "source": "Kanal D — broadcaster CDN",
           "url": "https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3",
-          "status": "unreachable",
-          "reason": "ValueError: insufficient decoded video frames/duration (exit 0, 1 frames, 4.01s)"
+          "status": "video_decoded",
+          "reason": "Decoded video and available audio",
+          "media": {
+            "frames": 100,
+            "decoded_seconds": 4.0,
+            "video_codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "audio_codec": "aac"
+          },
+          "freshness": {
+            "status": "recent",
+            "latest_segment_end": "2026-12-01T19:02:08.581000+00:00",
+            "age_seconds": 0.1
+          }
         },
         {
           "source": "iptv-org Turkey",
           "url": "https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3",
-          "status": "unreachable",
-          "reason": "ValueError: insufficient decoded video frames/duration (exit 0, 1 frames, 4.01s)"
+          "status": "video_decoded",
+          "reason": "Decoded video and available audio",
+          "media": {
+            "frames": 100,
+            "decoded_seconds": 4.0,
+            "video_codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "audio_codec": "aac"
+          },
+          "freshness": {
+            "status": "recent",
+            "latest_segment_end": "2026-12-01T19:02:08.581000+00:00",
+            "age_seconds": 0.1
+          }
         },
         {
           "source": "iptv-org Turkish language",
           "url": "https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3",
-          "status": "unreachable",
-          "reason": "ValueError: insufficient decoded video frames/duration (exit 0, 1 frames, 4.01s)"
+          "status": "video_decoded",
+          "reason": "Decoded video and available audio",
+          "media": {
+            "frames": 100,
+            "decoded_seconds": 4.0,
+            "video_codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "audio_codec": "aac"
+          },
+          "freshness": {
+            "status": "recent",
+            "latest_segment_end": "2026-12-01T19:02:08.581000+00:00",
+            "age_seconds": 0.1
+          }
         },
         {
           "source": "IPTV Nexus Turkish",
           "url": "https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3",
-          "status": "unreachable",
-          "reason": "ValueError: insufficient decoded video frames/duration (exit 0, 1 frames, 4.01s)"
+          "status": "video_decoded",
+          "reason": "Decoded video and available audio",
+          "media": {
+            "frames": 100,
+            "decoded_seconds": 4.0,
+            "video_codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "audio_codec": "aac"
+          },
+          "freshness": {
+            "status": "recent",
+            "latest_segment_end": "2026-12-01T19:02:08.581000+00:00",
+            "age_seconds": 0.1
+          }
         },
         {
           "source": "discevisita Turkish national and Cyprus channels",
           "url": "https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=",
-          "status": "unreachable",
-          "reason": "ValueError: insufficient decoded video frames/duration (exit 0, 1 frames, 4.00s)"
+          "status": "video_decoded",
+          "reason": "Decoded video and available audio",
+          "media": {
+            "frames": 100,
+            "decoded_seconds": 4.0,
+            "video_codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "audio_codec": "aac"
+          },
+          "freshness": {
+            "status": "recent",
+            "latest_segment_end": "2026-12-01T19:05:22.107000+00:00",
+            "age_seconds": 0.1
+          }
         }
       ]
     },
@@ -877,8 +1097,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:46:45.152000+00:00",
-            "age_seconds": 32.1
+            "latest_segment_end": "2026-12-01T19:01:42.529000+00:00",
+            "age_seconds": 26.1
           }
         },
         {
@@ -908,8 +1128,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:50:10+00:00",
-            "age_seconds": 8.6
+            "latest_segment_end": "2026-12-01T19:05:10+00:00",
+            "age_seconds": 6.6
           }
         },
         {
@@ -927,8 +1147,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:46:45.152000+00:00",
-            "age_seconds": 32.1
+            "latest_segment_end": "2026-12-01T19:01:42.529000+00:00",
+            "age_seconds": 26.1
           }
         }
       ]
@@ -961,8 +1181,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:46:52.275000+00:00",
-            "age_seconds": 26.1
+            "latest_segment_end": "2026-12-01T19:01:47.703000+00:00",
+            "age_seconds": 22.1
           }
         },
         {
@@ -980,8 +1200,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:53.574000+00:00",
-            "age_seconds": -65.7
+            "latest_segment_end": "2026-12-01T19:07:56.666000+00:00",
+            "age_seconds": -252.5
           }
         },
         {
@@ -999,8 +1219,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:53.574000+00:00",
-            "age_seconds": -65.7
+            "latest_segment_end": "2026-12-01T19:07:56.666000+00:00",
+            "age_seconds": -252.5
           }
         },
         {
@@ -1018,8 +1238,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:53.574000+00:00",
-            "age_seconds": -65.7
+            "latest_segment_end": "2026-12-01T19:07:56.666000+00:00",
+            "age_seconds": -252.5
           }
         },
         {
@@ -1070,8 +1290,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:46:49.779000+00:00",
-            "age_seconds": 30.1
+            "latest_segment_end": "2026-12-01T19:02:02.313000+00:00",
+            "age_seconds": 10.2
           }
         },
         {
@@ -1089,8 +1309,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:46:49.779000+00:00",
-            "age_seconds": 30.1
+            "latest_segment_end": "2026-12-01T19:02:02.313000+00:00",
+            "age_seconds": 10.2
           }
         },
         {
@@ -1108,8 +1328,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:46:49.779000+00:00",
-            "age_seconds": 30.1
+            "latest_segment_end": "2026-12-01T19:02:02.313000+00:00",
+            "age_seconds": 10.2
           }
         },
         {
@@ -1127,8 +1347,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:46:49.779000+00:00",
-            "age_seconds": 30.1
+            "latest_segment_end": "2026-12-01T19:02:02.313000+00:00",
+            "age_seconds": 10.2
           }
         },
         {
@@ -1146,8 +1366,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:46:49.779000+00:00",
-            "age_seconds": 30.1
+            "latest_segment_end": "2026-12-01T19:02:02.313000+00:00",
+            "age_seconds": 10.2
           }
         }
       ]
@@ -1220,8 +1440,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:47:21.309000+00:00",
-            "age_seconds": 0.1
+            "latest_segment_end": "2026-12-01T19:02:03.499000+00:00",
+            "age_seconds": 9.5
           }
         },
         {
@@ -1299,7 +1519,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 99,
+            "frames": 100,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -1308,8 +1528,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:47:22.651000+00:00",
-            "age_seconds": 0.1
+            "latest_segment_end": "2026-12-01T19:01:56.877000+00:00",
+            "age_seconds": 16.1
           }
         },
         {
@@ -1414,8 +1634,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:47:13.355966+00:00",
-            "age_seconds": 9.4
+            "latest_segment_end": "2026-12-01T19:02:09.372000+00:00",
+            "age_seconds": 6.9
           }
         },
         {
@@ -1427,21 +1647,8 @@
         {
           "source": "iptv-org selected United States",
           "url": "https://jmp2.uk/plu-6350fdd266e9ea0007bedec5.m3u8",
-          "status": "video_decoded",
-          "reason": "Decoded video and available audio",
-          "media": {
-            "frames": 120,
-            "decoded_seconds": 4.0,
-            "video_codec": "h264",
-            "width": 640,
-            "height": 360,
-            "audio_codec": "aac"
-          },
-          "freshness": {
-            "status": "recent",
-            "latest_segment_end": "2026-11-30T20:50:05+00:00",
-            "age_seconds": -21.9
-          }
+          "status": "unreachable",
+          "reason": "ValueError: insufficient decoded video frames/duration (exit 0, 120 frames, 0.00s)"
         }
       ]
     },
@@ -1473,8 +1680,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:47:13.550000+00:00",
-            "age_seconds": 10.5
+            "latest_segment_end": "2026-12-01T19:02:06.350000+00:00",
+            "age_seconds": 9.6
           }
         },
         {
@@ -1513,8 +1720,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:47:19.218100+00:00",
-            "age_seconds": 6.6
+            "latest_segment_end": "2026-12-01T19:02:09.226040+00:00",
+            "age_seconds": 8.0
           }
         },
         {
@@ -1532,8 +1739,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:47:19.218100+00:00",
-            "age_seconds": 6.6
+            "latest_segment_end": "2026-12-01T19:02:09.226040+00:00",
+            "age_seconds": 8.0
           }
         }
       ]
@@ -1576,8 +1783,8 @@
             "progress": {
               "status": "advancing",
               "observation_seconds": 7.5,
-              "initial_sequence": 304212,
-              "final_sequence": 304213
+              "initial_sequence": 320889,
+              "final_sequence": 320891
             }
           }
         },
@@ -1617,13 +1824,13 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:47:23.960000+00:00",
-            "age_seconds": 3.3,
+            "latest_segment_end": "2026-12-01T19:02:18.722000+00:00",
+            "age_seconds": 1.1,
             "progress": {
               "status": "advancing",
-              "observation_seconds": 13.5,
-              "initial_sequence": 238762,
-              "final_sequence": 238764
+              "observation_seconds": 15.0,
+              "initial_sequence": 252108,
+              "final_sequence": 252111
             }
           }
         },
@@ -1675,13 +1882,13 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:47:22.387000+00:00",
-            "age_seconds": 4.9,
+            "latest_segment_end": "2026-12-01T19:02:15.861000+00:00",
+            "age_seconds": 4.8,
             "progress": {
               "status": "advancing",
               "observation_seconds": 9.0,
-              "initial_sequence": 238812,
-              "final_sequence": 238814
+              "initial_sequence": 252170,
+              "final_sequence": 252171
             }
           }
         },
@@ -1733,13 +1940,13 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:47:22.823000+00:00",
-            "age_seconds": 5.3,
+            "latest_segment_end": "2026-12-01T19:02:16.823000+00:00",
+            "age_seconds": 4.2,
             "progress": {
               "status": "advancing",
               "observation_seconds": 9.0,
-              "initial_sequence": 61635,
-              "final_sequence": 61637
+              "initial_sequence": 74984,
+              "final_sequence": 74985
             }
           }
         },
@@ -1791,13 +1998,13 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:47:27.217000+00:00",
-            "age_seconds": 6.3,
+            "latest_segment_end": "2026-12-01T19:02:26.764000+00:00",
+            "age_seconds": -1.8,
             "progress": {
               "status": "advancing",
               "observation_seconds": 10.5,
-              "initial_sequence": 81808,
-              "final_sequence": 81810
+              "initial_sequence": 95157,
+              "final_sequence": 95158
             }
           }
         },
@@ -1849,13 +2056,13 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:47:34.539000+00:00",
-            "age_seconds": 0.4,
+            "latest_segment_end": "2026-12-01T19:02:22.066000+00:00",
+            "age_seconds": 4.3,
             "progress": {
               "status": "advancing",
               "observation_seconds": 9.0,
-              "initial_sequence": 81817,
-              "final_sequence": 81818
+              "initial_sequence": 7415,
+              "final_sequence": 7417
             }
           }
         },
@@ -1898,7 +2105,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 99,
+            "frames": 100,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -1907,13 +2114,13 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:47:35.378000+00:00",
-            "age_seconds": 2.0,
+            "latest_segment_end": "2026-12-01T19:02:30.847000+00:00",
+            "age_seconds": -0.1,
             "progress": {
               "status": "advancing",
               "observation_seconds": 9.0,
-              "initial_sequence": 9492,
-              "final_sequence": 9493
+              "initial_sequence": 22840,
+              "final_sequence": 22841
             }
           }
         },
@@ -1956,7 +2163,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 99,
+            "frames": 100,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -1965,13 +2172,13 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:47:37.079000+00:00",
-            "age_seconds": 1.3,
+            "latest_segment_end": "2026-12-01T19:02:31.073000+00:00",
+            "age_seconds": 0.2,
             "progress": {
               "status": "advancing",
               "observation_seconds": 9.0,
-              "initial_sequence": 999,
-              "final_sequence": 1001
+              "initial_sequence": 2352,
+              "final_sequence": 2353
             }
           }
         },
@@ -2023,13 +2230,13 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:47:34.845000+00:00",
-            "age_seconds": 5.9,
+            "latest_segment_end": "2026-12-01T19:02:27.496000+00:00",
+            "age_seconds": 4.8,
             "progress": {
               "status": "advancing",
-              "observation_seconds": 10.5,
-              "initial_sequence": 11688,
-              "final_sequence": 11690
+              "observation_seconds": 9.0,
+              "initial_sequence": 10634,
+              "final_sequence": 10636
             }
           }
         },
@@ -2081,13 +2288,13 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:47:39.512000+00:00",
-            "age_seconds": 2.3,
+            "latest_segment_end": "2026-12-01T19:02:32.947000+00:00",
+            "age_seconds": 3.0,
             "progress": {
               "status": "advancing",
               "observation_seconds": 9.0,
-              "initial_sequence": 8699,
-              "final_sequence": 8701
+              "initial_sequence": 22047,
+              "final_sequence": 22049
             }
           }
         },
@@ -2130,7 +2337,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 99,
+            "frames": 98,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -2139,13 +2346,13 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:47:42.776000+00:00",
-            "age_seconds": 2.3,
+            "latest_segment_end": "2026-12-01T19:02:33.652000+00:00",
+            "age_seconds": 2.9,
             "progress": {
               "status": "advancing",
               "observation_seconds": 9.0,
-              "initial_sequence": 81794,
-              "final_sequence": 81795
+              "initial_sequence": 95100,
+              "final_sequence": 95102
             }
           }
         },
@@ -2197,13 +2404,13 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:47:41.408000+00:00",
-            "age_seconds": 3.7,
+            "latest_segment_end": "2026-12-01T19:02:35.261000+00:00",
+            "age_seconds": 1.4,
             "progress": {
               "status": "advancing",
               "observation_seconds": 9.0,
-              "initial_sequence": 81967,
-              "final_sequence": 81969
+              "initial_sequence": 10852,
+              "final_sequence": 10853
             }
           }
         },
@@ -2246,7 +2453,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -2255,13 +2462,13 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:47:51.643000+00:00",
-            "age_seconds": -4.0,
+            "latest_segment_end": "2026-12-01T19:02:39.966000+00:00",
+            "age_seconds": 1.0,
             "progress": {
               "status": "advancing",
-              "observation_seconds": 10.5,
-              "initial_sequence": 56260,
-              "final_sequence": 56261
+              "observation_seconds": 9.0,
+              "initial_sequence": 69609,
+              "final_sequence": 69610
             }
           }
         },
@@ -2304,7 +2511,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 149,
+            "frames": 150,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1080,
@@ -2317,8 +2524,8 @@
             "progress": {
               "status": "advancing",
               "observation_seconds": 19.5,
-              "initial_sequence": 4647,
-              "final_sequence": 4649
+              "initial_sequence": 1072,
+              "final_sequence": 1074
             }
           }
         },
@@ -2328,7 +2535,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 144,
+            "frames": 155,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1080,
@@ -2341,8 +2548,8 @@
             "progress": {
               "status": "advancing",
               "observation_seconds": 19.5,
-              "initial_sequence": 4649,
-              "final_sequence": 4651
+              "initial_sequence": 1074,
+              "final_sequence": 1076
             }
           }
         },
@@ -2352,7 +2559,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 144,
+            "frames": 155,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1080,
@@ -2365,8 +2572,8 @@
             "progress": {
               "status": "advancing",
               "observation_seconds": 19.5,
-              "initial_sequence": 4649,
-              "final_sequence": 4651
+              "initial_sequence": 1074,
+              "final_sequence": 1076
             }
           }
         },
@@ -2376,7 +2583,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 144,
+            "frames": 155,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1080,
@@ -2389,8 +2596,8 @@
             "progress": {
               "status": "advancing",
               "observation_seconds": 19.5,
-              "initial_sequence": 4649,
-              "final_sequence": 4651
+              "initial_sequence": 1074,
+              "final_sequence": 1076
             }
           }
         }
@@ -2428,8 +2635,8 @@
             "progress": {
               "status": "advancing",
               "observation_seconds": 9.0,
-              "initial_sequence": 147622,
-              "final_sequence": 147623
+              "initial_sequence": 8434,
+              "final_sequence": 8436
             }
           }
         },
@@ -2439,7 +2646,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -2452,8 +2659,8 @@
             "progress": {
               "status": "advancing",
               "observation_seconds": 9.0,
-              "initial_sequence": 147623,
-              "final_sequence": 147624
+              "initial_sequence": 8436,
+              "final_sequence": 8437
             }
           }
         },
@@ -2463,7 +2670,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -2476,8 +2683,8 @@
             "progress": {
               "status": "advancing",
               "observation_seconds": 9.0,
-              "initial_sequence": 147623,
-              "final_sequence": 147624
+              "initial_sequence": 8436,
+              "final_sequence": 8437
             }
           }
         },
@@ -2487,7 +2694,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -2500,8 +2707,8 @@
             "progress": {
               "status": "advancing",
               "observation_seconds": 9.0,
-              "initial_sequence": 147623,
-              "final_sequence": 147624
+              "initial_sequence": 8436,
+              "final_sequence": 8437
             }
           }
         },
@@ -2524,8 +2731,8 @@
             "progress": {
               "status": "advancing",
               "observation_seconds": 9.0,
-              "initial_sequence": 147622,
-              "final_sequence": 147623
+              "initial_sequence": 8434,
+              "final_sequence": 8436
             }
           }
         }
@@ -2559,13 +2766,13 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:47:48.671000+00:00",
-            "age_seconds": 3.5,
+            "latest_segment_end": "2026-12-01T19:02:36.671000+00:00",
+            "age_seconds": 5.9,
             "progress": {
               "status": "advancing",
               "observation_seconds": 10.5,
-              "initial_sequence": 82855659,
-              "final_sequence": 82855661
+              "initial_sequence": 82869007,
+              "final_sequence": 82869009
             }
           }
         },
@@ -2605,13 +2812,13 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:47:49.911000+00:00",
-            "age_seconds": 2.7,
+            "latest_segment_end": "2026-12-01T19:02:37.911000+00:00",
+            "age_seconds": 8.2,
             "progress": {
               "status": "advancing",
               "observation_seconds": 10.5,
-              "initial_sequence": 82855659,
-              "final_sequence": 82855661
+              "initial_sequence": 82869007,
+              "final_sequence": 82869009
             }
           }
         },
@@ -2651,13 +2858,13 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:47:49.711000+00:00",
-            "age_seconds": 5.6,
+            "latest_segment_end": "2026-12-01T19:02:37.711000+00:00",
+            "age_seconds": 9.1,
             "progress": {
               "status": "advancing",
               "observation_seconds": 10.5,
-              "initial_sequence": 82855659,
-              "final_sequence": 82855661
+              "initial_sequence": 82869007,
+              "final_sequence": 82869009
             }
           }
         },
@@ -2697,13 +2904,13 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:47:48.791000+00:00",
-            "age_seconds": 6.5,
+            "latest_segment_end": "2026-12-01T19:02:42.791000+00:00",
+            "age_seconds": 4.0,
             "progress": {
               "status": "advancing",
               "observation_seconds": 10.5,
-              "initial_sequence": 82855659,
-              "final_sequence": 82855661
+              "initial_sequence": 82869008,
+              "final_sequence": 82869010
             }
           }
         },
@@ -2767,7 +2974,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -2785,7 +2992,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -2803,7 +3010,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -2839,14 +3046,14 @@
             "frames": 100,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
-            "width": 1280,
-            "height": 720,
+            "width": 1920,
+            "height": 1080,
             "audio_codec": "aac"
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:00+00:00",
-            "age_seconds": 1.3
+            "latest_segment_end": "2026-12-01T19:02:50+00:00",
+            "age_seconds": 1.7
           }
         },
         {
@@ -2858,14 +3065,14 @@
             "frames": 100,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
-            "width": 1280,
-            "height": 720,
+            "width": 1920,
+            "height": 1080,
             "audio_codec": "aac"
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:00+00:00",
-            "age_seconds": 1.3
+            "latest_segment_end": "2026-12-01T19:02:50+00:00",
+            "age_seconds": 1.7
           }
         },
         {
@@ -2877,14 +3084,14 @@
             "frames": 100,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
-            "width": 1280,
-            "height": 720,
+            "width": 1920,
+            "height": 1080,
             "audio_codec": "aac"
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:00+00:00",
-            "age_seconds": 1.3
+            "latest_segment_end": "2026-12-01T19:02:50+00:00",
+            "age_seconds": 1.7
           }
         }
       ]
@@ -2917,8 +3124,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:00+00:00",
-            "age_seconds": 4.3
+            "latest_segment_end": "2026-12-01T19:02:50+00:00",
+            "age_seconds": 2.8
           }
         },
         {
@@ -2936,8 +3143,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:00+00:00",
-            "age_seconds": 4.3
+            "latest_segment_end": "2026-12-01T19:02:50+00:00",
+            "age_seconds": 2.8
           }
         },
         {
@@ -2955,8 +3162,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:00+00:00",
-            "age_seconds": 4.3
+            "latest_segment_end": "2026-12-01T19:02:50+00:00",
+            "age_seconds": 2.8
           }
         }
       ]
@@ -3134,7 +3341,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -3143,8 +3350,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:47:59.577000+00:00",
-            "age_seconds": 8.2
+            "latest_segment_end": "2026-12-01T19:02:52.757000+00:00",
+            "age_seconds": 6.2
           }
         },
         {
@@ -3153,7 +3360,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -3162,8 +3369,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:47:59.577000+00:00",
-            "age_seconds": 8.2
+            "latest_segment_end": "2026-12-01T19:02:52.757000+00:00",
+            "age_seconds": 6.2
           }
         },
         {
@@ -3172,7 +3379,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -3181,8 +3388,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:47:59.577000+00:00",
-            "age_seconds": 8.2
+            "latest_segment_end": "2026-12-01T19:02:52.757000+00:00",
+            "age_seconds": 6.2
           }
         }
       ]
@@ -3234,7 +3441,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 98,
+            "frames": 97,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1024,
@@ -3267,7 +3474,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 120,
+            "frames": 119,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -3285,7 +3492,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 120,
+            "frames": 119,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -3303,7 +3510,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 120,
+            "frames": 119,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -3336,7 +3543,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 200,
+            "frames": 198,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -3354,7 +3561,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 200,
+            "frames": 198,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -3372,7 +3579,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 200,
+            "frames": 198,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -3390,26 +3597,52 @@
       "channel": "id:atv.tr",
       "name": "ATV (Turkiye) (1080p)",
       "status": "video_decoded",
-      "selected_url": "http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8",
-      "selected_source": "IPTV Nexus Turkish",
+      "selected_url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8",
+      "selected_source": "iptv-org Turkey",
       "selected_streams": [
         {
-          "url": "http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8",
-          "source": "IPTV Nexus Turkish"
+          "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8",
+          "source": "iptv-org Turkey"
         }
       ],
       "candidates": [
         {
           "source": "iptv-org Turkey",
           "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8",
-          "status": "unreachable",
-          "reason": "TimeoutError: The read operation timed out"
+          "status": "video_decoded",
+          "reason": "Decoded video and available audio",
+          "media": {
+            "frames": 100,
+            "decoded_seconds": 4.0,
+            "video_codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "audio_codec": "aac"
+          },
+          "freshness": {
+            "status": "recent",
+            "latest_segment_end": "2026-12-01T19:03:00+00:00",
+            "age_seconds": 4.1
+          }
         },
         {
           "source": "iptv-org Turkish language",
           "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8",
-          "status": "unreachable",
-          "reason": "TimeoutError: The read operation timed out"
+          "status": "video_decoded",
+          "reason": "Decoded video and available audio",
+          "media": {
+            "frames": 100,
+            "decoded_seconds": 4.0,
+            "video_codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "audio_codec": "aac"
+          },
+          "freshness": {
+            "status": "recent",
+            "latest_segment_end": "2026-12-01T19:03:00+00:00",
+            "age_seconds": 4.1
+          }
         },
         {
           "source": "IPTV Nexus Turkish",
@@ -3426,93 +3659,34 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:50:20+00:00",
-            "age_seconds": 3.7
+            "latest_segment_end": "2026-12-01T19:05:20+00:00",
+            "age_seconds": 4.5
           }
         },
         {
           "source": "discevisita Turkish national and Cyprus channels",
           "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8",
-          "status": "unreachable",
-          "reason": "TimeoutError: The read operation timed out"
+          "status": "video_decoded",
+          "reason": "Decoded video and available audio",
+          "media": {
+            "frames": 100,
+            "decoded_seconds": 4.0,
+            "video_codec": "h264",
+            "width": 640,
+            "height": 360,
+            "audio_codec": "aac"
+          },
+          "freshness": {
+            "status": "recent",
+            "latest_segment_end": "2026-12-01T19:05:40+00:00",
+            "age_seconds": 6.8
+          }
         }
       ]
     },
     {
       "channel": "id:atvalanya.tr",
       "name": "ATV Alanya (1080p)",
-      "status": "video_decoded",
-      "selected_url": "https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8",
-      "selected_source": "iptv-org Turkey",
-      "selected_streams": [
-        {
-          "url": "https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8",
-          "source": "iptv-org Turkey"
-        }
-      ],
-      "candidates": [
-        {
-          "source": "iptv-org Turkey",
-          "url": "https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8",
-          "status": "video_decoded",
-          "reason": "Decoded video and available audio",
-          "media": {
-            "frames": 95,
-            "decoded_seconds": 4.0,
-            "video_codec": "h264",
-            "width": 1920,
-            "height": 1080,
-            "audio_codec": "aac"
-          },
-          "freshness": {
-            "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:07.828000+00:00",
-            "age_seconds": 3.3
-          }
-        },
-        {
-          "source": "iptv-org Turkish language",
-          "url": "https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8",
-          "status": "video_decoded",
-          "reason": "Decoded video and available audio",
-          "media": {
-            "frames": 95,
-            "decoded_seconds": 4.0,
-            "video_codec": "h264",
-            "width": 1920,
-            "height": 1080,
-            "audio_codec": "aac"
-          },
-          "freshness": {
-            "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:07.828000+00:00",
-            "age_seconds": 3.3
-          }
-        },
-        {
-          "source": "IPTV Nexus Turkish",
-          "url": "https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8",
-          "status": "video_decoded",
-          "reason": "Decoded video and available audio",
-          "media": {
-            "frames": 95,
-            "decoded_seconds": 4.0,
-            "video_codec": "h264",
-            "width": 1920,
-            "height": 1080,
-            "audio_codec": "aac"
-          },
-          "freshness": {
-            "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:07.828000+00:00",
-            "age_seconds": 3.3
-          }
-        }
-      ]
-    },
-    {
-      "channel": "id:atvavrupa.tr",
-      "name": "ATV Avrupa (576p)",
       "status": "dropped",
       "selected_url": null,
       "selected_source": null,
@@ -3520,21 +3694,90 @@
       "candidates": [
         {
           "source": "iptv-org Turkey",
-          "url": "https://flask-api-hls-atvavrupahdtrkvz-live.onrender.com/hls_stream/master.m3u8",
+          "url": "https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8",
           "status": "unreachable",
-          "reason": "HTTPError: HTTP Error 503: Service Unavailable"
+          "reason": "HTTPError: HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "iptv-org Turkish language",
+          "url": "https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8",
+          "status": "unreachable",
+          "reason": "HTTPError: HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "IPTV Nexus Turkish",
+          "url": "https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8",
+          "status": "unreachable",
+          "reason": "HTTPError: HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    {
+      "channel": "id:atvavrupa.tr",
+      "name": "ATV Avrupa (576p)",
+      "status": "video_decoded",
+      "selected_url": "https://flask-api-hls-atvavrupahdtrkvz-live.onrender.com/hls_stream/master.m3u8",
+      "selected_source": "iptv-org Turkey",
+      "selected_streams": [
+        {
+          "url": "https://flask-api-hls-atvavrupahdtrkvz-live.onrender.com/hls_stream/master.m3u8",
+          "source": "iptv-org Turkey"
+        }
+      ],
+      "candidates": [
+        {
+          "source": "iptv-org Turkey",
+          "url": "https://flask-api-hls-atvavrupahdtrkvz-live.onrender.com/hls_stream/master.m3u8",
+          "status": "video_decoded",
+          "reason": "Decoded video and available audio",
+          "media": {
+            "frames": 100,
+            "decoded_seconds": 4.0,
+            "video_codec": "h264",
+            "width": 1024,
+            "height": 576,
+            "audio_codec": "aac"
+          },
+          "freshness": {
+            "status": "unknown",
+            "reason": "No HLS program timestamps"
+          }
         },
         {
           "source": "iptv-org Turkish language",
           "url": "https://flask-api-hls-atvavrupahdtrkvz-live.onrender.com/hls_stream/master.m3u8",
-          "status": "unreachable",
-          "reason": "HTTPError: HTTP Error 503: Service Unavailable"
+          "status": "video_decoded",
+          "reason": "Decoded video and available audio",
+          "media": {
+            "frames": 100,
+            "decoded_seconds": 4.0,
+            "video_codec": "h264",
+            "width": 1024,
+            "height": 576,
+            "audio_codec": "aac"
+          },
+          "freshness": {
+            "status": "unknown",
+            "reason": "No HLS program timestamps"
+          }
         },
         {
           "source": "IPTV Nexus Turkish",
           "url": "https://flask-api-hls-atvavrupahdtrkvz-live.onrender.com/hls_stream/master.m3u8",
-          "status": "unreachable",
-          "reason": "HTTPError: HTTP Error 503: Service Unavailable"
+          "status": "video_decoded",
+          "reason": "Decoded video and available audio",
+          "media": {
+            "frames": 100,
+            "decoded_seconds": 4.0,
+            "video_codec": "h264",
+            "width": 1024,
+            "height": 576,
+            "audio_codec": "aac"
+          },
+          "freshness": {
+            "status": "unknown",
+            "reason": "No HLS program timestamps"
+          }
         }
       ]
     },
@@ -3624,7 +3867,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 90,
+            "frames": 91,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -3642,7 +3885,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 90,
+            "frames": 91,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -3660,7 +3903,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 90,
+            "frames": 91,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -3736,8 +3979,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:12.440000+00:00",
-            "age_seconds": 1.4
+            "latest_segment_end": "2026-12-01T19:03:05.167000+00:00",
+            "age_seconds": 0.1
           }
         },
         {
@@ -3755,8 +3998,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:12.440000+00:00",
-            "age_seconds": 1.4
+            "latest_segment_end": "2026-12-01T19:03:05.167000+00:00",
+            "age_seconds": 0.1
           }
         },
         {
@@ -3765,7 +4008,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 96,
+            "frames": 97,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -3917,7 +4160,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 98,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -3935,7 +4178,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 98,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -3953,7 +4196,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 98,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -3970,28 +4213,72 @@
     {
       "channel": "id:cine1.tr",
       "name": "Cine 1 (1080p)",
-      "status": "dropped",
-      "selected_url": null,
-      "selected_source": null,
-      "selected_streams": [],
+      "status": "video_decoded",
+      "selected_url": "https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8",
+      "selected_source": "iptv-org Turkey",
+      "selected_streams": [
+        {
+          "url": "https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8",
+          "source": "iptv-org Turkey"
+        }
+      ],
       "candidates": [
         {
           "source": "iptv-org Turkey",
           "url": "https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8",
-          "status": "unreachable",
-          "reason": "HTTPError: HTTP Error 404: Not Found"
+          "status": "video_decoded",
+          "reason": "Decoded video and available audio",
+          "media": {
+            "frames": 199,
+            "decoded_seconds": 4.0,
+            "video_codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "audio_codec": "aac"
+          },
+          "freshness": {
+            "status": "recent",
+            "latest_segment_end": "2026-12-01T19:03:06.592000+00:00",
+            "age_seconds": -0.6
+          }
         },
         {
           "source": "iptv-org Turkish language",
           "url": "https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8",
-          "status": "unreachable",
-          "reason": "HTTPError: HTTP Error 404: Not Found"
+          "status": "video_decoded",
+          "reason": "Decoded video and available audio",
+          "media": {
+            "frames": 199,
+            "decoded_seconds": 4.0,
+            "video_codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "audio_codec": "aac"
+          },
+          "freshness": {
+            "status": "recent",
+            "latest_segment_end": "2026-12-01T19:03:06.592000+00:00",
+            "age_seconds": -0.6
+          }
         },
         {
           "source": "IPTV Nexus Turkish",
           "url": "https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8",
-          "status": "unreachable",
-          "reason": "HTTPError: HTTP Error 404: Not Found"
+          "status": "video_decoded",
+          "reason": "Decoded video and available audio",
+          "media": {
+            "frames": 199,
+            "decoded_seconds": 4.0,
+            "video_codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "audio_codec": "aac"
+          },
+          "freshness": {
+            "status": "recent",
+            "latest_segment_end": "2026-12-01T19:03:06.592000+00:00",
+            "age_seconds": -0.6
+          }
         }
       ]
     },
@@ -4101,7 +4388,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -4119,7 +4406,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -4137,7 +4424,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -4170,7 +4457,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 99,
+            "frames": 100,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -4188,7 +4475,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 99,
+            "frames": 100,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -4206,7 +4493,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 99,
+            "frames": 100,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -4239,7 +4526,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 98,
+            "frames": 73,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -4257,7 +4544,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 98,
+            "frames": 73,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -4275,7 +4562,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 98,
+            "frames": 73,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -4439,19 +4726,19 @@
           "source": "iptv-org Turkey",
           "url": "https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8",
           "status": "unreachable",
-          "reason": "ValueError: Stale HLS: latest dated media is 1059 seconds old (limit 900)"
+          "reason": "ValueError: Stale HLS: latest dated media is 1060 seconds old (limit 900)"
         },
         {
           "source": "iptv-org Turkish language",
           "url": "https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8",
           "status": "unreachable",
-          "reason": "ValueError: Stale HLS: latest dated media is 1059 seconds old (limit 900)"
+          "reason": "ValueError: Stale HLS: latest dated media is 1060 seconds old (limit 900)"
         },
         {
           "source": "IPTV Nexus Turkish",
           "url": "https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8",
           "status": "unreachable",
-          "reason": "ValueError: Stale HLS: latest dated media is 1059 seconds old (limit 900)"
+          "reason": "ValueError: Stale HLS: latest dated media is 1060 seconds old (limit 900)"
         }
       ]
     },
@@ -4483,8 +4770,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:18.538000+00:00",
-            "age_seconds": 0.9
+            "latest_segment_end": "2026-12-01T19:03:08.538000+00:00",
+            "age_seconds": 2.1
           }
         },
         {
@@ -4502,8 +4789,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:18.538000+00:00",
-            "age_seconds": 0.9
+            "latest_segment_end": "2026-12-01T19:03:08.538000+00:00",
+            "age_seconds": 2.1
           }
         },
         {
@@ -4521,8 +4808,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:18.538000+00:00",
-            "age_seconds": 0.9
+            "latest_segment_end": "2026-12-01T19:03:08.538000+00:00",
+            "age_seconds": 2.1
           }
         }
       ]
@@ -4660,7 +4947,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -4721,7 +5008,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 199,
+            "frames": 198,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -4739,7 +5026,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 199,
+            "frames": 198,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -4757,7 +5044,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 199,
+            "frames": 198,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -4852,19 +5139,19 @@
           "source": "iptv-org Turkey",
           "url": "https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8",
           "status": "unreachable",
-          "reason": "ValueError: Stale HLS: latest dated media is 1058 seconds old (limit 900)"
+          "reason": "ValueError: Stale HLS: latest dated media is 1064 seconds old (limit 900)"
         },
         {
           "source": "iptv-org Turkish language",
           "url": "https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8",
           "status": "unreachable",
-          "reason": "ValueError: Stale HLS: latest dated media is 1058 seconds old (limit 900)"
+          "reason": "ValueError: Stale HLS: latest dated media is 1064 seconds old (limit 900)"
         },
         {
           "source": "IPTV Nexus Turkish",
           "url": "https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8",
           "status": "unreachable",
-          "reason": "ValueError: Stale HLS: latest dated media is 1058 seconds old (limit 900)"
+          "reason": "ValueError: Stale HLS: latest dated media is 1064 seconds old (limit 900)"
         }
       ]
     },
@@ -4957,7 +5244,7 @@
           "reason": "Decoded video and available audio",
           "media": {
             "frames": 120,
-            "decoded_seconds": 4.0,
+            "decoded_seconds": 4.004,
             "video_codec": "h264",
             "width": 1280,
             "height": 720,
@@ -4975,7 +5262,7 @@
           "reason": "Decoded video and available audio",
           "media": {
             "frames": 120,
-            "decoded_seconds": 4.0,
+            "decoded_seconds": 4.004,
             "video_codec": "h264",
             "width": 1280,
             "height": 720,
@@ -4993,7 +5280,7 @@
           "reason": "Decoded video and available audio",
           "media": {
             "frames": 120,
-            "decoded_seconds": 4.0,
+            "decoded_seconds": 4.004,
             "video_codec": "h264",
             "width": 1280,
             "height": 720,
@@ -5009,69 +5296,28 @@
     {
       "channel": "id:flashhabertv.tr",
       "name": "Flash Haber TV (1080p)",
-      "status": "video_decoded",
-      "selected_url": "https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8",
-      "selected_source": "iptv-org Turkey",
-      "selected_streams": [
-        {
-          "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8",
-          "source": "iptv-org Turkey"
-        }
-      ],
+      "status": "dropped",
+      "selected_url": null,
+      "selected_source": null,
+      "selected_streams": [],
       "candidates": [
         {
           "source": "iptv-org Turkey",
           "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8",
-          "status": "video_decoded",
-          "reason": "Decoded video and available audio",
-          "media": {
-            "frames": 73,
-            "decoded_seconds": 4.0,
-            "video_codec": "h264",
-            "width": 1920,
-            "height": 1080,
-            "audio_codec": "aac"
-          },
-          "freshness": {
-            "status": "unknown",
-            "reason": "No HLS program timestamps"
-          }
+          "status": "unreachable",
+          "reason": "ValueError: Video decode exceeded the wall-clock timeout"
         },
         {
           "source": "iptv-org Turkish language",
           "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8",
-          "status": "video_decoded",
-          "reason": "Decoded video and available audio",
-          "media": {
-            "frames": 73,
-            "decoded_seconds": 4.0,
-            "video_codec": "h264",
-            "width": 1920,
-            "height": 1080,
-            "audio_codec": "aac"
-          },
-          "freshness": {
-            "status": "unknown",
-            "reason": "No HLS program timestamps"
-          }
+          "status": "unreachable",
+          "reason": "ValueError: Video decode exceeded the wall-clock timeout"
         },
         {
           "source": "IPTV Nexus Turkish",
           "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8",
-          "status": "video_decoded",
-          "reason": "Decoded video and available audio",
-          "media": {
-            "frames": 73,
-            "decoded_seconds": 4.0,
-            "video_codec": "h264",
-            "width": 1920,
-            "height": 1080,
-            "audio_codec": "aac"
-          },
-          "freshness": {
-            "status": "unknown",
-            "reason": "No HLS program timestamps"
-          }
+          "status": "unreachable",
+          "reason": "ValueError: Video decode exceeded the wall-clock timeout"
         }
       ]
     },
@@ -5115,8 +5361,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:50:01.084000+00:00",
-            "age_seconds": 0.3
+            "latest_segment_end": "2026-12-01T19:05:07.775000+00:00",
+            "age_seconds": 0.2
           }
         }
       ]
@@ -5177,13 +5423,13 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:22.829000+00:00",
-            "age_seconds": 1.9,
+            "latest_segment_end": "2026-12-01T19:03:10.480000+00:00",
+            "age_seconds": 4.3,
             "progress": {
               "status": "advancing",
-              "observation_seconds": 9.0,
-              "initial_sequence": 276905,
-              "final_sequence": 276907
+              "observation_seconds": 10.5,
+              "initial_sequence": 290315,
+              "final_sequence": 290317
             }
           }
         },
@@ -5202,13 +5448,13 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:22.829000+00:00",
-            "age_seconds": 1.9,
+            "latest_segment_end": "2026-12-01T19:03:10.480000+00:00",
+            "age_seconds": 4.3,
             "progress": {
               "status": "advancing",
-              "observation_seconds": 9.0,
-              "initial_sequence": 276905,
-              "final_sequence": 276907
+              "observation_seconds": 10.5,
+              "initial_sequence": 290315,
+              "final_sequence": 290317
             }
           }
         },
@@ -5227,13 +5473,13 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:57.929000+00:00",
-            "age_seconds": 4.6,
+            "latest_segment_end": "2026-12-01T19:05:08.580000+00:00",
+            "age_seconds": -0.6,
             "progress": {
               "status": "advancing",
-              "observation_seconds": 10.5,
-              "initial_sequence": 276921,
-              "final_sequence": 276923
+              "observation_seconds": 9.0,
+              "initial_sequence": 290335,
+              "final_sequence": 290336
             }
           }
         }
@@ -5354,8 +5600,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:00.072000+00:00",
-            "age_seconds": 28.1
+            "latest_segment_end": "2026-12-01T19:03:00.741000+00:00",
+            "age_seconds": 16.1
           }
         },
         {
@@ -5373,8 +5619,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:00.072000+00:00",
-            "age_seconds": 28.1
+            "latest_segment_end": "2026-12-01T19:03:00.741000+00:00",
+            "age_seconds": 16.1
           }
         },
         {
@@ -5392,8 +5638,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:00.072000+00:00",
-            "age_seconds": 28.1
+            "latest_segment_end": "2026-12-01T19:03:00.741000+00:00",
+            "age_seconds": 16.1
           }
         }
       ]
@@ -5429,7 +5675,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -5533,69 +5779,28 @@
     {
       "channel": "id:kanal3.tr",
       "name": "Kanal 3 (1080p) [Not 24/7]",
-      "status": "video_decoded",
-      "selected_url": "https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/playlist.m3u8",
-      "selected_source": "iptv-org Turkey",
-      "selected_streams": [
-        {
-          "url": "https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/playlist.m3u8",
-          "source": "iptv-org Turkey"
-        }
-      ],
+      "status": "dropped",
+      "selected_url": null,
+      "selected_source": null,
+      "selected_streams": [],
       "candidates": [
         {
           "source": "iptv-org Turkey",
           "url": "https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/playlist.m3u8",
-          "status": "video_decoded",
-          "reason": "Decoded video and available audio",
-          "media": {
-            "frames": 100,
-            "decoded_seconds": 4.0,
-            "video_codec": "h264",
-            "width": 1920,
-            "height": 1080,
-            "audio_codec": "aac"
-          },
-          "freshness": {
-            "status": "unknown",
-            "reason": "No HLS program timestamps"
-          }
+          "status": "unreachable",
+          "reason": "HTTPError: HTTP Error 404: Not Found"
         },
         {
           "source": "iptv-org Turkish language",
           "url": "https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/playlist.m3u8",
-          "status": "video_decoded",
-          "reason": "Decoded video and available audio",
-          "media": {
-            "frames": 100,
-            "decoded_seconds": 4.0,
-            "video_codec": "h264",
-            "width": 1920,
-            "height": 1080,
-            "audio_codec": "aac"
-          },
-          "freshness": {
-            "status": "unknown",
-            "reason": "No HLS program timestamps"
-          }
+          "status": "unreachable",
+          "reason": "HTTPError: HTTP Error 404: Not Found"
         },
         {
           "source": "IPTV Nexus Turkish",
           "url": "https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/playlist.m3u8",
-          "status": "video_decoded",
-          "reason": "Decoded video and available audio",
-          "media": {
-            "frames": 100,
-            "decoded_seconds": 4.0,
-            "video_codec": "h264",
-            "width": 1920,
-            "height": 1080,
-            "audio_codec": "aac"
-          },
-          "freshness": {
-            "status": "unknown",
-            "reason": "No HLS program timestamps"
-          }
+          "status": "unreachable",
+          "reason": "HTTPError: HTTP Error 404: Not Found"
         }
       ]
     },
@@ -5639,8 +5844,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:50:00+00:00",
-            "age_seconds": 5.1
+            "latest_segment_end": "2026-12-01T19:05:10+00:00",
+            "age_seconds": -0.9
           }
         }
       ]
@@ -5733,7 +5938,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 98,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -5751,7 +5956,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 98,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -5769,7 +5974,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 98,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -5880,8 +6085,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:27.200000+00:00",
-            "age_seconds": 5.2
+            "latest_segment_end": "2026-12-01T19:03:15.839000+00:00",
+            "age_seconds": 5.1
           }
         },
         {
@@ -5899,8 +6104,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:27.200000+00:00",
-            "age_seconds": 5.2
+            "latest_segment_end": "2026-12-01T19:03:15.839000+00:00",
+            "age_seconds": 5.1
           }
         },
         {
@@ -5918,8 +6123,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:27.200000+00:00",
-            "age_seconds": 5.2
+            "latest_segment_end": "2026-12-01T19:03:15.839000+00:00",
+            "age_seconds": 5.1
           }
         }
       ]
@@ -6109,7 +6314,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 99,
+            "frames": 98,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -6127,7 +6332,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 99,
+            "frames": 98,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -6145,7 +6350,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 99,
+            "frames": 98,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -6320,8 +6525,8 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
-            "decoded_seconds": 4.0,
+            "frames": 99,
+            "decoded_seconds": 3.98,
             "video_codec": "h264",
             "width": 1920,
             "height": 1080,
@@ -6338,8 +6543,8 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
-            "decoded_seconds": 4.0,
+            "frames": 99,
+            "decoded_seconds": 3.98,
             "video_codec": "h264",
             "width": 1920,
             "height": 1080,
@@ -6356,8 +6561,8 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
-            "decoded_seconds": 4.0,
+            "frames": 99,
+            "decoded_seconds": 3.98,
             "video_codec": "h264",
             "width": 1920,
             "height": 1080,
@@ -6389,7 +6594,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 198,
+            "frames": 200,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -6407,7 +6612,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 198,
+            "frames": 200,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -6425,7 +6630,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 198,
+            "frames": 200,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -6458,7 +6663,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 99,
+            "frames": 98,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -6467,8 +6672,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:29.215000+00:00",
-            "age_seconds": 5.6
+            "latest_segment_end": "2026-12-01T19:03:25.711000+00:00",
+            "age_seconds": -0.5
           }
         }
       ]
@@ -6492,7 +6697,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 99,
+            "frames": 100,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -6501,8 +6706,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:35.280000+00:00",
-            "age_seconds": -0.3
+            "latest_segment_end": "2026-12-01T19:03:23.753000+00:00",
+            "age_seconds": 1.7
           }
         },
         {
@@ -6511,7 +6716,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 99,
+            "frames": 100,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -6520,8 +6725,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:35.280000+00:00",
-            "age_seconds": -0.3
+            "latest_segment_end": "2026-12-01T19:03:23.753000+00:00",
+            "age_seconds": 1.7
           }
         },
         {
@@ -6530,7 +6735,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 99,
+            "frames": 100,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -6539,8 +6744,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:35.280000+00:00",
-            "age_seconds": -0.3
+            "latest_segment_end": "2026-12-01T19:03:23.753000+00:00",
+            "age_seconds": 1.7
           }
         }
       ]
@@ -6564,7 +6769,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -6582,7 +6787,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -6600,7 +6805,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -6670,8 +6875,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:22.468000+00:00",
-            "age_seconds": 13.5
+            "latest_segment_end": "2026-12-01T19:03:11.268000+00:00",
+            "age_seconds": 15.1
           }
         },
         {
@@ -6689,8 +6894,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:22.468000+00:00",
-            "age_seconds": 13.5
+            "latest_segment_end": "2026-12-01T19:03:11.268000+00:00",
+            "age_seconds": 15.1
           }
         },
         {
@@ -6708,8 +6913,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:22.468000+00:00",
-            "age_seconds": 13.5
+            "latest_segment_end": "2026-12-01T19:03:11.268000+00:00",
+            "age_seconds": 15.1
           }
         }
       ]
@@ -6802,7 +7007,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 99,
+            "frames": 100,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -6820,7 +7025,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 99,
+            "frames": 100,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -6838,7 +7043,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 99,
+            "frames": 100,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -6871,7 +7076,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 98,
+            "frames": 73,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -6889,7 +7094,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 98,
+            "frames": 73,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -6907,7 +7112,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 98,
+            "frames": 73,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -7011,16 +7216,34 @@
     {
       "channel": "id:mekameleentv.tr",
       "name": "Mekameleen TV (1080p)",
-      "status": "dropped",
-      "selected_url": null,
-      "selected_source": null,
-      "selected_streams": [],
+      "status": "video_decoded",
+      "selected_url": "https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8",
+      "selected_source": "iptv-org Turkey",
+      "selected_streams": [
+        {
+          "url": "https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8",
+          "source": "iptv-org Turkey"
+        }
+      ],
       "candidates": [
         {
           "source": "iptv-org Turkey",
           "url": "https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8",
-          "status": "unreachable",
-          "reason": "HTTPError: HTTP Error 404: Not Found"
+          "status": "video_decoded",
+          "reason": "Decoded video and available audio",
+          "media": {
+            "frames": 99,
+            "decoded_seconds": 4.0,
+            "video_codec": "h264",
+            "width": 718,
+            "height": 404,
+            "audio_codec": "aac"
+          },
+          "freshness": {
+            "status": "recent",
+            "latest_segment_end": "2026-12-01T19:03:21.107000+00:00",
+            "age_seconds": 7.1
+          }
         }
       ]
     },
@@ -7043,7 +7266,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 120,
+            "frames": 119,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -7061,7 +7284,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 120,
+            "frames": 119,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -7079,7 +7302,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 120,
+            "frames": 119,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -7398,15 +7621,10 @@
     {
       "channel": "id:nowtv.tr",
       "name": "NOW (720p)",
-      "status": "video_decoded",
-      "selected_url": "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8",
-      "selected_source": "discevisita Turkish national and Cyprus channels",
-      "selected_streams": [
-        {
-          "url": "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8",
-          "source": "discevisita Turkish national and Cyprus channels"
-        }
-      ],
+      "status": "dropped",
+      "selected_url": null,
+      "selected_source": null,
+      "selected_streams": [],
       "candidates": [
         {
           "source": "iptv-org Turkey",
@@ -7429,20 +7647,8 @@
         {
           "source": "discevisita Turkish national and Cyprus channels",
           "url": "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8",
-          "status": "video_decoded",
-          "reason": "Decoded video and available audio",
-          "media": {
-            "frames": 100,
-            "decoded_seconds": 4.0,
-            "video_codec": "h264",
-            "width": 854,
-            "height": 480,
-            "audio_codec": "aac"
-          },
-          "freshness": {
-            "status": "unknown",
-            "reason": "No HLS program timestamps"
-          }
+          "status": "unreachable",
+          "reason": "TimeoutError: The read operation timed out"
         }
       ]
     },
@@ -7465,7 +7671,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -7483,7 +7689,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -7501,7 +7707,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -7603,7 +7809,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -7621,7 +7827,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -7639,7 +7845,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -7684,7 +7890,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 200,
+            "frames": 198,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -7745,7 +7951,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 98,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -7763,7 +7969,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 98,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -7781,7 +7987,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 98,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -7952,7 +8158,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 117,
+            "frames": 118,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -7970,7 +8176,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 117,
+            "frames": 118,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -7988,7 +8194,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 117,
+            "frames": 118,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -8057,7 +8263,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -8090,7 +8296,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 118,
+            "frames": 117,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -8108,7 +8314,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 118,
+            "frames": 117,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -8126,7 +8332,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 118,
+            "frames": 117,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -8159,7 +8365,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 118,
+            "frames": 117,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -8177,7 +8383,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 118,
+            "frames": 117,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -8195,7 +8401,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 118,
+            "frames": 117,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -8358,8 +8564,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:56.361000+00:00",
-            "age_seconds": 2.9
+            "latest_segment_end": "2026-12-01T19:04:56.361000+00:00",
+            "age_seconds": 5.2
           }
         }
       ]
@@ -8367,69 +8573,28 @@
     {
       "channel": "id:semerkandtv.tr",
       "name": "Semerkand TV (1080p) [Not 24/7]",
-      "status": "video_decoded",
-      "selected_url": "https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8",
-      "selected_source": "iptv-org Turkey",
-      "selected_streams": [
-        {
-          "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8",
-          "source": "iptv-org Turkey"
-        }
-      ],
+      "status": "dropped",
+      "selected_url": null,
+      "selected_source": null,
+      "selected_streams": [],
       "candidates": [
         {
           "source": "iptv-org Turkey",
           "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8",
-          "status": "video_decoded",
-          "reason": "Decoded video and available audio",
-          "media": {
-            "frames": 73,
-            "decoded_seconds": 4.0,
-            "video_codec": "h264",
-            "width": 1920,
-            "height": 1080,
-            "audio_codec": "aac"
-          },
-          "freshness": {
-            "status": "unknown",
-            "reason": "No HLS program timestamps"
-          }
+          "status": "unreachable",
+          "reason": "HTTPError: HTTP Error 404: Not Found"
         },
         {
           "source": "iptv-org Turkish language",
           "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8",
-          "status": "video_decoded",
-          "reason": "Decoded video and available audio",
-          "media": {
-            "frames": 73,
-            "decoded_seconds": 4.0,
-            "video_codec": "h264",
-            "width": 1920,
-            "height": 1080,
-            "audio_codec": "aac"
-          },
-          "freshness": {
-            "status": "unknown",
-            "reason": "No HLS program timestamps"
-          }
+          "status": "unreachable",
+          "reason": "HTTPError: HTTP Error 404: Not Found"
         },
         {
           "source": "IPTV Nexus Turkish",
           "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8",
-          "status": "video_decoded",
-          "reason": "Decoded video and available audio",
-          "media": {
-            "frames": 73,
-            "decoded_seconds": 4.0,
-            "video_codec": "h264",
-            "width": 1920,
-            "height": 1080,
-            "audio_codec": "aac"
-          },
-          "freshness": {
-            "status": "unknown",
-            "reason": "No HLS program timestamps"
-          }
+          "status": "unreachable",
+          "reason": "HTTPError: HTTP Error 404: Not Found"
         }
       ]
     },
@@ -8461,8 +8626,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:35.107000+00:00",
-            "age_seconds": -49.1
+            "latest_segment_end": "2026-12-01T19:04:33.547000+00:00",
+            "age_seconds": -51.5
           }
         },
         {
@@ -8480,8 +8645,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:35.107000+00:00",
-            "age_seconds": -49.1
+            "latest_segment_end": "2026-12-01T19:04:33.547000+00:00",
+            "age_seconds": -51.5
           }
         },
         {
@@ -8499,8 +8664,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:35.107000+00:00",
-            "age_seconds": -49.1
+            "latest_segment_end": "2026-12-01T19:04:33.547000+00:00",
+            "age_seconds": -51.5
           }
         }
       ]
@@ -8508,22 +8673,53 @@
     {
       "channel": "id:showturk.tr",
       "name": "Show Turk (1080p)",
-      "status": "dropped",
-      "selected_url": null,
-      "selected_source": null,
-      "selected_streams": [],
+      "status": "video_decoded",
+      "selected_url": "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8",
+      "selected_source": "iptv-org Turkey",
+      "selected_streams": [
+        {
+          "url": "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8",
+          "source": "iptv-org Turkey"
+        }
+      ],
       "candidates": [
         {
           "source": "iptv-org Turkey",
-          "url": "https://raw.githubusercontent.com/bnyusuf67-crypto/streams/refs/heads/main/streams/shturk.m3u8",
-          "status": "unreachable",
-          "reason": "HTTPError: HTTP Error 404: Not Found"
+          "url": "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8",
+          "status": "video_decoded",
+          "reason": "Decoded video and available audio",
+          "media": {
+            "frames": 100,
+            "decoded_seconds": 4.0,
+            "video_codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "audio_codec": "aac"
+          },
+          "freshness": {
+            "status": "recent",
+            "latest_segment_end": "2026-12-01T19:03:40+00:00",
+            "age_seconds": 3.4
+          }
         },
         {
           "source": "iptv-org Turkish language",
-          "url": "https://raw.githubusercontent.com/bnyusuf67-crypto/streams/refs/heads/main/streams/shturk.m3u8",
-          "status": "unreachable",
-          "reason": "HTTPError: HTTP Error 404: Not Found"
+          "url": "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8",
+          "status": "video_decoded",
+          "reason": "Decoded video and available audio",
+          "media": {
+            "frames": 100,
+            "decoded_seconds": 4.0,
+            "video_codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "audio_codec": "aac"
+          },
+          "freshness": {
+            "status": "recent",
+            "latest_segment_end": "2026-12-01T19:03:40+00:00",
+            "age_seconds": 3.4
+          }
         },
         {
           "source": "IPTV Nexus Turkish",
@@ -8561,8 +8757,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:46.479000+00:00",
-            "age_seconds": 1.7
+            "latest_segment_end": "2026-12-01T19:03:42.880000+00:00",
+            "age_seconds": 3.0
           }
         },
         {
@@ -8580,8 +8776,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:46.479000+00:00",
-            "age_seconds": 1.7
+            "latest_segment_end": "2026-12-01T19:03:42.880000+00:00",
+            "age_seconds": 3.0
           }
         },
         {
@@ -8599,8 +8795,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:46.479000+00:00",
-            "age_seconds": 1.7
+            "latest_segment_end": "2026-12-01T19:03:42.880000+00:00",
+            "age_seconds": 3.0
           }
         }
       ]
@@ -8624,7 +8820,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 99,
+            "frames": 98,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -8642,7 +8838,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 99,
+            "frames": 98,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -8660,7 +8856,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 99,
+            "frames": 98,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -8755,19 +8951,19 @@
           "source": "iptv-org Turkey",
           "url": "https://tele1-live.ercdn.net/tele1/tele1.m3u8",
           "status": "unreachable",
-          "reason": "ValueError: Frozen HLS: no new media segments appeared during the live progress check"
+          "reason": "HTTPError: HTTP Error 404: Not Found"
         },
         {
           "source": "iptv-org Turkish language",
           "url": "https://tele1-live.ercdn.net/tele1/tele1.m3u8",
           "status": "unreachable",
-          "reason": "ValueError: Frozen HLS: no new media segments appeared during the live progress check"
+          "reason": "HTTPError: HTTP Error 404: Not Found"
         },
         {
           "source": "IPTV Nexus Turkish",
           "url": "https://tele1-live.ercdn.net/tele1/tele1.m3u8",
           "status": "unreachable",
-          "reason": "ValueError: Frozen HLS: no new media segments appeared during the live progress check"
+          "reason": "HTTPError: HTTP Error 404: Not Found"
         }
       ]
     },
@@ -8915,7 +9111,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 98,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -8933,7 +9129,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 98,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -8951,7 +9147,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 98,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -8969,7 +9165,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 98,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -9099,7 +9295,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -9117,7 +9313,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -9135,7 +9331,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -9152,118 +9348,53 @@
     {
       "channel": "id:trt1.tr",
       "name": "TRT 1 (1440p)",
-      "status": "video_decoded",
-      "selected_url": "https://tv-trt1.medya.trt.com.tr/master.m3u8",
-      "selected_source": "iptv-org Turkey",
-      "selected_streams": [
-        {
-          "url": "https://tv-trt1.medya.trt.com.tr/master.m3u8",
-          "source": "iptv-org Turkey"
-        }
-      ],
+      "status": "dropped",
+      "selected_url": null,
+      "selected_source": null,
+      "selected_streams": [],
       "candidates": [
         {
           "source": "iptv-org Turkey",
           "url": "https://tv-trt1.medya.trt.com.tr/master.m3u8",
-          "status": "video_decoded",
-          "reason": "Decoded video and available audio",
-          "media": {
-            "frames": 200,
-            "decoded_seconds": 4.0,
-            "video_codec": "h264",
-            "width": 640,
-            "height": 360,
-            "audio_codec": "aac"
-          },
-          "freshness": {
-            "status": "unknown",
-            "reason": "No HLS program timestamps"
-          }
+          "status": "unreachable",
+          "reason": "HTTPError: HTTP Error 403: Forbidden"
         },
         {
           "source": "iptv-org Turkish language",
           "url": "https://tv-trt1.medya.trt.com.tr/master.m3u8",
-          "status": "video_decoded",
-          "reason": "Decoded video and available audio",
-          "media": {
-            "frames": 200,
-            "decoded_seconds": 4.0,
-            "video_codec": "h264",
-            "width": 640,
-            "height": 360,
-            "audio_codec": "aac"
-          },
-          "freshness": {
-            "status": "unknown",
-            "reason": "No HLS program timestamps"
-          }
+          "status": "unreachable",
+          "reason": "HTTPError: HTTP Error 403: Forbidden"
         },
         {
           "source": "Free-TV Turkey",
           "url": "https://tv-trt1.medya.trt.com.tr/master.m3u8",
-          "status": "video_decoded",
-          "reason": "Decoded video and available audio",
-          "media": {
-            "frames": 200,
-            "decoded_seconds": 4.0,
-            "video_codec": "h264",
-            "width": 640,
-            "height": 360,
-            "audio_codec": "aac"
-          },
-          "freshness": {
-            "status": "unknown",
-            "reason": "No HLS program timestamps"
-          }
+          "status": "unreachable",
+          "reason": "HTTPError: HTTP Error 403: Forbidden"
         },
         {
           "source": "IPTV Nexus Turkish",
           "url": "https://tv-trt1.medya.trt.com.tr/master.m3u8",
-          "status": "video_decoded",
-          "reason": "Decoded video and available audio",
-          "media": {
-            "frames": 200,
-            "decoded_seconds": 4.0,
-            "video_codec": "h264",
-            "width": 640,
-            "height": 360,
-            "audio_codec": "aac"
-          },
-          "freshness": {
-            "status": "unknown",
-            "reason": "No HLS program timestamps"
-          }
+          "status": "unreachable",
+          "reason": "HTTPError: HTTP Error 403: Forbidden"
         },
         {
           "source": "discevisita Turkish national and Cyprus channels",
           "url": "https://tv-trt1.medya.trt.com.tr/master.m3u8",
-          "status": "video_decoded",
-          "reason": "Decoded video and available audio",
-          "media": {
-            "frames": 200,
-            "decoded_seconds": 4.0,
-            "video_codec": "h264",
-            "width": 640,
-            "height": 360,
-            "audio_codec": "aac"
-          },
-          "freshness": {
-            "status": "unknown",
-            "reason": "No HLS program timestamps"
-          }
+          "status": "unreachable",
+          "reason": "HTTPError: HTTP Error 403: Forbidden"
         }
       ]
     },
     {
       "channel": "id:trt2.tr",
       "name": "TRT 2 (1440p) [Geo-blocked]",
-      "status": "video_decoded",
+      "status": "geo_skipped",
       "selected_url": "https://tv-trt2.medya.trt.com.tr/master.m3u8",
-      "selected_source": "IPTV Nexus Turkish",
+      "selected_source": "iptv-org Turkey",
       "selected_streams": [
         {
           "url": "https://tv-trt2.medya.trt.com.tr/master.m3u8",
-          "source": "IPTV Nexus Turkish"
+          "source": "iptv-org Turkey"
         }
       ],
       "candidates": [
@@ -9288,38 +9419,14 @@
         {
           "source": "IPTV Nexus Turkish",
           "url": "https://tv-trt2.medya.trt.com.tr/master.m3u8",
-          "status": "video_decoded",
-          "reason": "Decoded video and available audio",
-          "media": {
-            "frames": 100,
-            "decoded_seconds": 4.0,
-            "video_codec": "h264",
-            "width": 1280,
-            "height": 720,
-            "audio_codec": "aac"
-          },
-          "freshness": {
-            "status": "unknown",
-            "reason": "No HLS program timestamps"
-          }
+          "status": "unreachable",
+          "reason": "HTTPError: HTTP Error 403: Forbidden"
         },
         {
           "source": "discevisita Turkish national and Cyprus channels",
           "url": "https://tv-trt2.medya.trt.com.tr/master.m3u8",
-          "status": "video_decoded",
-          "reason": "Decoded video and available audio",
-          "media": {
-            "frames": 100,
-            "decoded_seconds": 4.0,
-            "video_codec": "h264",
-            "width": 1280,
-            "height": 720,
-            "audio_codec": "aac"
-          },
-          "freshness": {
-            "status": "unknown",
-            "reason": "No HLS program timestamps"
-          }
+          "status": "unreachable",
+          "reason": "HTTPError: HTTP Error 403: Forbidden"
         }
       ]
     },
@@ -9363,31 +9470,31 @@
           "source": "iptv-org Turkey",
           "url": "https://tv-trtavaz.medya.trt.com.tr/master.m3u8",
           "status": "unreachable",
-          "reason": "ValueError: Stale HLS: latest dated media is 46493 seconds old (limit 900)"
+          "reason": "ValueError: Stale HLS: latest dated media is 60860 seconds old (limit 900)"
         },
         {
           "source": "iptv-org Turkish language",
           "url": "https://tv-trtavaz.medya.trt.com.tr/master.m3u8",
           "status": "unreachable",
-          "reason": "ValueError: Stale HLS: latest dated media is 46493 seconds old (limit 900)"
+          "reason": "ValueError: Stale HLS: latest dated media is 60860 seconds old (limit 900)"
         },
         {
           "source": "Free-TV Turkey",
           "url": "https://tv-trtavaz.medya.trt.com.tr/master.m3u8",
           "status": "unreachable",
-          "reason": "ValueError: Stale HLS: latest dated media is 46493 seconds old (limit 900)"
+          "reason": "ValueError: Stale HLS: latest dated media is 60860 seconds old (limit 900)"
         },
         {
           "source": "IPTV Nexus Turkish",
           "url": "https://tv-trtavaz.medya.trt.com.tr/master.m3u8",
           "status": "unreachable",
-          "reason": "ValueError: Stale HLS: latest dated media is 46493 seconds old (limit 900)"
+          "reason": "ValueError: Stale HLS: latest dated media is 60860 seconds old (limit 900)"
         },
         {
           "source": "discevisita Turkish national and Cyprus channels",
           "url": "https://tv-trtavaz.medya.trt.com.tr/master.m3u8",
           "status": "unreachable",
-          "reason": "ValueError: Stale HLS: latest dated media is 46493 seconds old (limit 900)"
+          "reason": "ValueError: Stale HLS: latest dated media is 60860 seconds old (limit 900)"
         }
       ]
     },
@@ -9428,87 +9535,34 @@
     {
       "channel": "id:trtcocuk.tr",
       "name": "TRT Cocuk (1440p)",
-      "status": "video_decoded",
-      "selected_url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8",
-      "selected_source": "iptv-org Turkey",
-      "selected_streams": [
-        {
-          "url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8",
-          "source": "iptv-org Turkey"
-        }
-      ],
+      "status": "dropped",
+      "selected_url": null,
+      "selected_source": null,
+      "selected_streams": [],
       "candidates": [
         {
           "source": "iptv-org Turkey",
           "url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8",
-          "status": "video_decoded",
-          "reason": "Decoded video and available audio",
-          "media": {
-            "frames": 100,
-            "decoded_seconds": 4.0,
-            "video_codec": "h264",
-            "width": 1280,
-            "height": 720,
-            "audio_codec": "aac"
-          },
-          "freshness": {
-            "status": "unknown",
-            "reason": "No HLS program timestamps"
-          }
+          "status": "unreachable",
+          "reason": "HTTPError: HTTP Error 403: Forbidden"
         },
         {
           "source": "iptv-org Turkish language",
           "url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8",
-          "status": "video_decoded",
-          "reason": "Decoded video and available audio",
-          "media": {
-            "frames": 100,
-            "decoded_seconds": 4.0,
-            "video_codec": "h264",
-            "width": 1280,
-            "height": 720,
-            "audio_codec": "aac"
-          },
-          "freshness": {
-            "status": "unknown",
-            "reason": "No HLS program timestamps"
-          }
+          "status": "unreachable",
+          "reason": "HTTPError: HTTP Error 403: Forbidden"
         },
         {
           "source": "Free-TV Turkey",
           "url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8",
-          "status": "video_decoded",
-          "reason": "Decoded video and available audio",
-          "media": {
-            "frames": 100,
-            "decoded_seconds": 4.0,
-            "video_codec": "h264",
-            "width": 1280,
-            "height": 720,
-            "audio_codec": "aac"
-          },
-          "freshness": {
-            "status": "unknown",
-            "reason": "No HLS program timestamps"
-          }
+          "status": "unreachable",
+          "reason": "HTTPError: HTTP Error 403: Forbidden"
         },
         {
           "source": "IPTV Nexus Turkish",
           "url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8",
-          "status": "video_decoded",
-          "reason": "Decoded video and available audio",
-          "media": {
-            "frames": 100,
-            "decoded_seconds": 4.0,
-            "video_codec": "h264",
-            "width": 1280,
-            "height": 720,
-            "audio_codec": "aac"
-          },
-          "freshness": {
-            "status": "unknown",
-            "reason": "No HLS program timestamps"
-          }
+          "status": "unreachable",
+          "reason": "HTTPError: HTTP Error 403: Forbidden"
         }
       ]
     },
@@ -9721,13 +9775,13 @@
     {
       "channel": "id:trtgenc.tr",
       "name": "TRT Genc (1440p) [Geo-blocked]",
-      "status": "geo_skipped",
+      "status": "video_decoded",
       "selected_url": "https://tv-trtgenc.medya.trt.com.tr/master.m3u8",
-      "selected_source": "iptv-org Turkey",
+      "selected_source": "IPTV Nexus Turkish",
       "selected_streams": [
         {
           "url": "https://tv-trtgenc.medya.trt.com.tr/master.m3u8",
-          "source": "iptv-org Turkey"
+          "source": "IPTV Nexus Turkish"
         }
       ],
       "candidates": [
@@ -9746,8 +9800,20 @@
         {
           "source": "IPTV Nexus Turkish",
           "url": "https://tv-trtgenc.medya.trt.com.tr/master.m3u8",
-          "status": "unreachable",
-          "reason": "HTTPError: HTTP Error 403: Forbidden"
+          "status": "video_decoded",
+          "reason": "Decoded video and available audio",
+          "media": {
+            "frames": 100,
+            "decoded_seconds": 4.0,
+            "video_codec": "h264",
+            "width": 640,
+            "height": 360,
+            "audio_codec": "aac"
+          },
+          "freshness": {
+            "status": "unknown",
+            "reason": "No HLS program timestamps"
+          }
         }
       ]
     },
@@ -9770,17 +9836,17 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 99,
-            "decoded_seconds": 3.999,
+            "frames": 100,
+            "decoded_seconds": 4.0,
             "video_codec": "h264",
-            "width": null,
-            "height": null,
+            "width": 1280,
+            "height": 720,
             "audio_codec": "aac"
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:43.120000+00:00",
-            "age_seconds": 16.3
+            "latest_segment_end": "2026-12-01T19:03:43.120000+00:00",
+            "age_seconds": 14.6
           }
         },
         {
@@ -9789,17 +9855,17 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 99,
-            "decoded_seconds": 3.999,
+            "frames": 100,
+            "decoded_seconds": 4.0,
             "video_codec": "h264",
-            "width": null,
-            "height": null,
+            "width": 1280,
+            "height": 720,
             "audio_codec": "aac"
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:43.120000+00:00",
-            "age_seconds": 16.3
+            "latest_segment_end": "2026-12-01T19:03:43.120000+00:00",
+            "age_seconds": 14.6
           }
         },
         {
@@ -9808,17 +9874,17 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 99,
-            "decoded_seconds": 3.999,
+            "frames": 100,
+            "decoded_seconds": 4.0,
             "video_codec": "h264",
-            "width": null,
-            "height": null,
+            "width": 1280,
+            "height": 720,
             "audio_codec": "aac"
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:43.120000+00:00",
-            "age_seconds": 16.3
+            "latest_segment_end": "2026-12-01T19:03:43.120000+00:00",
+            "age_seconds": 14.6
           }
         },
         {
@@ -9827,17 +9893,17 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 99,
-            "decoded_seconds": 3.999,
+            "frames": 100,
+            "decoded_seconds": 4.0,
             "video_codec": "h264",
-            "width": null,
-            "height": null,
+            "width": 1280,
+            "height": 720,
             "audio_codec": "aac"
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:43.120000+00:00",
-            "age_seconds": 16.3
+            "latest_segment_end": "2026-12-01T19:03:43.120000+00:00",
+            "age_seconds": 14.6
           }
         },
         {
@@ -9846,17 +9912,17 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 99,
-            "decoded_seconds": 3.999,
+            "frames": 100,
+            "decoded_seconds": 4.0,
             "video_codec": "h264",
-            "width": null,
-            "height": null,
+            "width": 1280,
+            "height": 720,
             "audio_codec": "aac"
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:43.120000+00:00",
-            "age_seconds": 16.3
+            "latest_segment_end": "2026-12-01T19:03:43.120000+00:00",
+            "age_seconds": 14.6
           }
         }
       ]
@@ -9889,8 +9955,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:43.440000+00:00",
-            "age_seconds": 17.8
+            "latest_segment_end": "2026-12-01T19:03:43.440000+00:00",
+            "age_seconds": 13.9
           }
         },
         {
@@ -9908,8 +9974,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:43.440000+00:00",
-            "age_seconds": 17.8
+            "latest_segment_end": "2026-12-01T19:03:43.440000+00:00",
+            "age_seconds": 13.9
           }
         }
       ]
@@ -9942,8 +10008,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:51+00:00",
-            "age_seconds": 11.5
+            "latest_segment_end": "2026-12-01T19:03:45.240000+00:00",
+            "age_seconds": 13.2
           }
         },
         {
@@ -9961,8 +10027,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:51+00:00",
-            "age_seconds": 11.5
+            "latest_segment_end": "2026-12-01T19:03:45.240000+00:00",
+            "age_seconds": 13.2
           }
         },
         {
@@ -9980,8 +10046,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:01.400000+00:00",
-            "age_seconds": 14.1
+            "latest_segment_end": "2026-12-01T19:03:55.400000+00:00",
+            "age_seconds": 17.8
           }
         },
         {
@@ -9999,8 +10065,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:51+00:00",
-            "age_seconds": 11.5
+            "latest_segment_end": "2026-12-01T19:03:45.240000+00:00",
+            "age_seconds": 13.2
           }
         }
       ]
@@ -10201,7 +10267,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -10219,7 +10285,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -10237,7 +10303,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -10255,7 +10321,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 99,
+            "frames": 100,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -10300,7 +10366,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 99,
+            "frames": 98,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -10333,7 +10399,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 89,
+            "frames": 53,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -10351,7 +10417,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 89,
+            "frames": 53,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -10369,7 +10435,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 89,
+            "frames": 53,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -10402,7 +10468,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 97,
+            "frames": 95,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 832,
@@ -10420,7 +10486,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 97,
+            "frames": 95,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 832,
@@ -10438,7 +10504,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 97,
+            "frames": 95,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 832,
@@ -10540,7 +10606,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 99,
+            "frames": 98,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -10558,7 +10624,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 99,
+            "frames": 98,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -10576,7 +10642,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 99,
+            "frames": 98,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -10618,8 +10684,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:25.307000+00:00",
-            "age_seconds": -19.0
+            "latest_segment_end": "2026-12-01T19:04:17.507000+00:00",
+            "age_seconds": -13.4
           }
         },
         {
@@ -10637,8 +10703,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:25.307000+00:00",
-            "age_seconds": -19.0
+            "latest_segment_end": "2026-12-01T19:04:17.507000+00:00",
+            "age_seconds": -13.4
           }
         },
         {
@@ -10656,8 +10722,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:25.307000+00:00",
-            "age_seconds": -19.0
+            "latest_segment_end": "2026-12-01T19:04:17.507000+00:00",
+            "age_seconds": -13.4
           }
         }
       ]
@@ -10718,8 +10784,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:09.819000+00:00",
-            "age_seconds": -1.8
+            "latest_segment_end": "2026-12-01T19:04:07.599000+00:00",
+            "age_seconds": -1.7
           }
         },
         {
@@ -10737,8 +10803,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:09.819000+00:00",
-            "age_seconds": -1.8
+            "latest_segment_end": "2026-12-01T19:04:07.599000+00:00",
+            "age_seconds": -1.7
           }
         },
         {
@@ -10756,8 +10822,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:09.819000+00:00",
-            "age_seconds": -1.8
+            "latest_segment_end": "2026-12-01T19:04:07.599000+00:00",
+            "age_seconds": -1.7
           }
         }
       ]
@@ -10790,8 +10856,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:09.480000+00:00",
-            "age_seconds": -0.4
+            "latest_segment_end": "2026-12-01T19:04:09.480000+00:00",
+            "age_seconds": -3.1
           }
         }
       ]
@@ -10846,8 +10912,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:05.740000+00:00",
-            "age_seconds": 3.6
+            "latest_segment_end": "2026-12-01T19:04:03.740000+00:00",
+            "age_seconds": 3.2
           }
         },
         {
@@ -10865,8 +10931,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:05.740000+00:00",
-            "age_seconds": 3.6
+            "latest_segment_end": "2026-12-01T19:04:03.740000+00:00",
+            "age_seconds": 3.2
           }
         }
       ]
@@ -10890,7 +10956,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 119,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 640,
@@ -10899,8 +10965,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:02.670000+00:00",
-            "age_seconds": 7.7
+            "latest_segment_end": "2026-12-01T19:04:01.233000+00:00",
+            "age_seconds": 8.8
           }
         }
       ]
@@ -10960,7 +11026,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 200,
+            "frames": 198,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -11002,8 +11068,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:07.280000+00:00",
-            "age_seconds": 3.1
+            "latest_segment_end": "2026-12-01T19:04:03.280000+00:00",
+            "age_seconds": 4.3
           }
         },
         {
@@ -11021,8 +11087,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:07.280000+00:00",
-            "age_seconds": 3.1
+            "latest_segment_end": "2026-12-01T19:04:03.280000+00:00",
+            "age_seconds": 4.3
           }
         }
       ]
@@ -11046,7 +11112,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 94,
+            "frames": 98,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 360,
@@ -11064,7 +11130,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 94,
+            "frames": 98,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 360,
@@ -11097,7 +11163,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 99,
+            "frames": 100,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -11106,8 +11172,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:05.577000+00:00",
-            "age_seconds": 5.5
+            "latest_segment_end": "2026-12-01T19:04:04.757000+00:00",
+            "age_seconds": 4.4
           }
         }
       ]
@@ -11138,11 +11204,11 @@
       "channel": "id:lovenature.ca",
       "name": "Love Nature (1080p)",
       "status": "video_decoded",
-      "selected_url": "https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8",
+      "selected_url": "https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8",
       "selected_source": "iptv-org Turkish language",
       "selected_streams": [
         {
-          "url": "https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8",
+          "url": "https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8",
           "source": "iptv-org Turkish language"
         }
       ],
@@ -11150,21 +11216,8 @@
         {
           "source": "iptv-org Turkish language",
           "url": "https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8",
-          "status": "video_decoded",
-          "reason": "Decoded video and available audio",
-          "media": {
-            "frames": 120,
-            "decoded_seconds": 4.003,
-            "video_codec": "h264",
-            "width": 426,
-            "height": 240,
-            "audio_codec": "aac"
-          },
-          "freshness": {
-            "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:05.996266+00:00",
-            "age_seconds": 5.7
-          }
+          "status": "unreachable",
+          "reason": "HTTPError: HTTP Error 404: Not Found"
         },
         {
           "source": "iptv-org Turkish language",
@@ -11181,28 +11234,15 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:31.569000+00:00",
-            "age_seconds": -19.2
+            "latest_segment_end": "2026-12-01T19:04:32.429000+00:00",
+            "age_seconds": -21.8
           }
         },
         {
           "source": "IPTV Nexus Turkish",
           "url": "https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8",
-          "status": "video_decoded",
-          "reason": "Decoded video and available audio",
-          "media": {
-            "frames": 120,
-            "decoded_seconds": 4.003,
-            "video_codec": "h264",
-            "width": 426,
-            "height": 240,
-            "audio_codec": "aac"
-          },
-          "freshness": {
-            "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:05.996266+00:00",
-            "age_seconds": 5.7
-          }
+          "status": "unreachable",
+          "reason": "HTTPError: HTTP Error 404: Not Found"
         }
       ]
     },
@@ -11225,7 +11265,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -11234,32 +11274,13 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:04.869000+00:00",
-            "age_seconds": 7.3
+            "latest_segment_end": "2026-12-01T19:04:05.509000+00:00",
+            "age_seconds": 5.1
           }
         },
         {
           "source": "IPTV Nexus Turkish",
           "url": "https://rrr.sz.xlcdn.com/?account=mceutv&file=mc2&output=playlist.m3u8&protocol=https&service=wowza&type=live",
-          "status": "video_decoded",
-          "reason": "Decoded video and available audio",
-          "media": {
-            "frames": 100,
-            "decoded_seconds": 4.0,
-            "video_codec": "h264",
-            "width": 1280,
-            "height": 720,
-            "audio_codec": "aac"
-          },
-          "freshness": {
-            "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:04.869000+00:00",
-            "age_seconds": 7.3
-          }
-        },
-        {
-          "source": "discevisita Turkish national and Cyprus channels",
-          "url": "https://rrr.sz.xlcdn.com/?account=mceutv&file=mc2&type=live&service=wowza&protocol=https&output=playlist.m3u8",
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
@@ -11272,8 +11293,27 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:50:20.869000+00:00",
-            "age_seconds": 6.0
+            "latest_segment_end": "2026-12-01T19:04:05.509000+00:00",
+            "age_seconds": 5.1
+          }
+        },
+        {
+          "source": "discevisita Turkish national and Cyprus channels",
+          "url": "https://rrr.sz.xlcdn.com/?account=mceutv&file=mc2&type=live&service=wowza&protocol=https&output=playlist.m3u8",
+          "status": "video_decoded",
+          "reason": "Decoded video and available audio",
+          "media": {
+            "frames": 100,
+            "decoded_seconds": 4.0,
+            "video_codec": "h264",
+            "width": 1280,
+            "height": 720,
+            "audio_codec": "aac"
+          },
+          "freshness": {
+            "status": "recent",
+            "latest_segment_end": "2026-12-01T19:05:25.229000+00:00",
+            "age_seconds": 5.1
           }
         }
       ]
@@ -11306,8 +11346,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:08.440000+00:00",
-            "age_seconds": 3.9
+            "latest_segment_end": "2026-12-01T19:04:06.440000+00:00",
+            "age_seconds": 3.8
           }
         },
         {
@@ -11325,8 +11365,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:08.440000+00:00",
-            "age_seconds": 3.9
+            "latest_segment_end": "2026-12-01T19:04:06.440000+00:00",
+            "age_seconds": 3.8
           }
         }
       ]
@@ -11359,8 +11399,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:09.640000+00:00",
-            "age_seconds": 3.2
+            "latest_segment_end": "2026-12-01T19:04:07.640000+00:00",
+            "age_seconds": 3.1
           }
         },
         {
@@ -11378,8 +11418,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:09.640000+00:00",
-            "age_seconds": 3.2
+            "latest_segment_end": "2026-12-01T19:04:07.640000+00:00",
+            "age_seconds": 3.1
           }
         }
       ]
@@ -11403,7 +11443,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 116,
+            "frames": 117,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 640,
@@ -11412,8 +11452,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:50:16.478000+00:00",
-            "age_seconds": -63.2
+            "latest_segment_end": "2026-12-01T19:05:13.795000+00:00",
+            "age_seconds": -62.2
           }
         },
         {
@@ -11422,7 +11462,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 116,
+            "frames": 117,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 640,
@@ -11431,8 +11471,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:50:16.478000+00:00",
-            "age_seconds": -63.2
+            "latest_segment_end": "2026-12-01T19:05:13.795000+00:00",
+            "age_seconds": -62.2
           }
         }
       ]
@@ -11667,8 +11707,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T21:00:30.520000+00:00",
-            "age_seconds": -673.9
+            "latest_segment_end": "2026-12-01T19:15:31.644000+00:00",
+            "age_seconds": -676.1
           }
         }
       ]
@@ -11765,8 +11805,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:12.734000+00:00",
-            "age_seconds": 5.8
+            "latest_segment_end": "2026-12-01T19:04:12.734000+00:00",
+            "age_seconds": 4.1
           }
         },
         {
@@ -11784,8 +11824,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:42.734000+00:00",
-            "age_seconds": 4.4
+            "latest_segment_end": "2026-12-01T19:04:48.734000+00:00",
+            "age_seconds": 1.8
           }
         }
       ]
@@ -11946,7 +11986,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 117,
+            "frames": 119,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 640,
@@ -11955,8 +11995,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:50:13.983839+00:00",
-            "age_seconds": -54.1
+            "latest_segment_end": "2026-12-01T19:05:17.138839+00:00",
+            "age_seconds": -59.2
           }
         }
       ]
@@ -12055,8 +12095,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:05.167000+00:00",
-            "age_seconds": 16.7
+            "latest_segment_end": "2026-12-01T19:04:05.167000+00:00",
+            "age_seconds": 14.9
           }
         },
         {
@@ -12074,8 +12114,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:43.908000+00:00",
-            "age_seconds": 2.0
+            "latest_segment_end": "2026-12-01T19:04:47.908000+00:00",
+            "age_seconds": 1.8
           }
         }
       ]
@@ -12100,7 +12140,7 @@
           "reason": "Decoded video and available audio",
           "media": {
             "frames": 120,
-            "decoded_seconds": 4.004,
+            "decoded_seconds": 4.001,
             "video_codec": "h264",
             "width": 1280,
             "height": 720,
@@ -12108,8 +12148,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:22.099000+00:00",
-            "age_seconds": 0.8
+            "latest_segment_end": "2026-12-01T19:04:17.242000+00:00",
+            "age_seconds": 3.5
           }
         }
       ]
@@ -12133,7 +12173,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 120,
+            "frames": 119,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -12142,7 +12182,7 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:55.821000+00:00",
+            "latest_segment_end": "2026-12-01T19:03:52.860000+00:00",
             "age_seconds": 27.3
           }
         },
@@ -12153,7 +12193,7 @@
           "reason": "Decoded video and available audio",
           "media": {
             "frames": 120,
-            "decoded_seconds": 4.004,
+            "decoded_seconds": 4.003,
             "video_codec": "h264",
             "width": 1920,
             "height": 1080,
@@ -12185,7 +12225,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 119,
+            "frames": 120,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -12194,8 +12234,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T15:49:19.449000-05:00",
-            "age_seconds": 4.4
+            "latest_segment_end": "2026-12-01T14:04:19.584000-05:00",
+            "age_seconds": 1.3
           }
         },
         {
@@ -12205,7 +12245,7 @@
           "reason": "Decoded video and available audio",
           "media": {
             "frames": 120,
-            "decoded_seconds": 4.0,
+            "decoded_seconds": 4.009,
             "video_codec": "h264",
             "width": 384,
             "height": 216,
@@ -12213,8 +12253,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:48.022000+00:00",
-            "age_seconds": 2.5
+            "latest_segment_end": "2026-12-01T19:04:52.022000+00:00",
+            "age_seconds": 1.4
           }
         }
       ]
@@ -12247,8 +12287,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T15:49:34.123000-05:00",
-            "age_seconds": -10.1
+            "latest_segment_end": "2026-12-01T14:04:31.860000-05:00",
+            "age_seconds": -9.6
           }
         }
       ]
@@ -12273,7 +12313,7 @@
           "reason": "Decoded video and available audio",
           "media": {
             "frames": 120,
-            "decoded_seconds": 4.0,
+            "decoded_seconds": 4.004,
             "video_codec": "h264",
             "width": 1920,
             "height": 1080,
@@ -12281,8 +12321,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:30.426000+00:00",
-            "age_seconds": -5.4
+            "latest_segment_end": "2026-12-01T19:04:24.840000+00:00",
+            "age_seconds": -2.7
           }
         }
       ]
@@ -12315,8 +12355,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:51:02.826400+00:00",
-            "age_seconds": -94.3
+            "latest_segment_end": "2026-12-01T19:06:04.060000+00:00",
+            "age_seconds": -96.3
           }
         }
       ]
@@ -12333,41 +12373,23 @@
           "source": "Free-TV United States",
           "url": "https://hls.botflix.tv/tv/index.m3u8",
           "status": "unreachable",
-          "reason": "ValueError: insufficient decoded video frames/duration (exit 0, 53 frames, 2.03s)"
+          "reason": "ValueError: insufficient decoded video frames/duration (exit 0, 2 frames, 3.00s)"
         }
       ]
     },
     {
       "channel": "name:botflixradioo",
       "name": "Botflix Radioo",
-      "status": "video_decoded",
-      "selected_url": "https://hls.botflix.tv/radioo/index.m3u8",
-      "selected_source": "Free-TV United States",
-      "selected_streams": [
-        {
-          "url": "https://hls.botflix.tv/radioo/index.m3u8",
-          "source": "Free-TV United States"
-        }
-      ],
+      "status": "dropped",
+      "selected_url": null,
+      "selected_source": null,
+      "selected_streams": [],
       "candidates": [
         {
           "source": "Free-TV United States",
           "url": "https://hls.botflix.tv/radioo/index.m3u8",
-          "status": "video_decoded",
-          "reason": "Decoded video and available audio",
-          "media": {
-            "frames": 119,
-            "decoded_seconds": 4.0,
-            "video_codec": "h264",
-            "width": 1920,
-            "height": 1080,
-            "audio_codec": "aac"
-          },
-          "freshness": {
-            "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:09.337000+00:00",
-            "age_seconds": 18.2
-          }
+          "status": "unreachable",
+          "reason": "ValueError: insufficient decoded video frames/duration (exit 0, 0 frames, 0.00s)"
         }
       ]
     },
@@ -12537,7 +12559,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 101,
+            "frames": 100,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 480,
@@ -12546,8 +12568,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:28.821000+00:00",
-            "age_seconds": 0.4
+            "latest_segment_end": "2026-12-01T19:04:24.821000+00:00",
+            "age_seconds": 1.6
           }
         }
       ]
@@ -12687,8 +12709,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:15.680000+00:00",
-            "age_seconds": 13.3
+            "latest_segment_end": "2026-12-01T19:04:13.440000+00:00",
+            "age_seconds": 13.6
           }
         }
       ]
@@ -12713,7 +12735,7 @@
           "reason": "Decoded video and available audio",
           "media": {
             "frames": 120,
-            "decoded_seconds": 4.004,
+            "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 384,
             "height": 216,
@@ -12721,8 +12743,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:20.222000+00:00",
-            "age_seconds": 9.5
+            "latest_segment_end": "2026-12-01T19:04:22.244000+00:00",
+            "age_seconds": 5.4
           }
         },
         {
@@ -12732,7 +12754,7 @@
           "reason": "Decoded video and available audio",
           "media": {
             "frames": 120,
-            "decoded_seconds": 4.004,
+            "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 384,
             "height": 216,
@@ -12740,8 +12762,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:20.222000+00:00",
-            "age_seconds": 9.5
+            "latest_segment_end": "2026-12-01T19:04:22.244000+00:00",
+            "age_seconds": 5.4
           }
         }
       ]
@@ -12765,7 +12787,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -12873,7 +12895,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 426,
@@ -12915,8 +12937,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:09.120000+00:00",
-            "age_seconds": 21.7
+            "latest_segment_end": "2026-12-01T19:04:07.680000+00:00",
+            "age_seconds": 22.6
           }
         }
       ]
@@ -12970,8 +12992,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:27.640000+00:00",
-            "age_seconds": 4.1
+            "latest_segment_end": "2026-12-01T19:04:27.640000+00:00",
+            "age_seconds": 3.7
           }
         }
       ]
@@ -13004,8 +13026,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:13.892000+00:00",
-            "age_seconds": 18.8
+            "latest_segment_end": "2026-12-01T19:04:15.052000+00:00",
+            "age_seconds": 17.4
           }
         }
       ]
@@ -13054,8 +13076,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:21.981262+00:00",
-            "age_seconds": 11.7
+            "latest_segment_end": "2026-12-01T19:04:21.926428+00:00",
+            "age_seconds": 11.3
           }
         }
       ]
@@ -13095,8 +13117,8 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 119,
-            "decoded_seconds": 4.004,
+            "frames": 120,
+            "decoded_seconds": 3.981,
             "video_codec": "h264",
             "width": 1280,
             "height": 720,
@@ -13137,8 +13159,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:31.240000+00:00",
-            "age_seconds": 5.3
+            "latest_segment_end": "2026-12-01T19:04:31.240000+00:00",
+            "age_seconds": 5.0
           }
         }
       ]
@@ -13171,8 +13193,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:48:10.120000+00:00",
-            "age_seconds": 86.6
+            "latest_segment_end": "2026-12-01T19:03:10.120000+00:00",
+            "age_seconds": 86.7
           }
         }
       ]
@@ -13205,8 +13227,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:32.120000+00:00",
-            "age_seconds": 4.6
+            "latest_segment_end": "2026-12-01T19:04:32.120000+00:00",
+            "age_seconds": 4.3
           }
         },
         {
@@ -13224,8 +13246,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:32.120000+00:00",
-            "age_seconds": 4.6
+            "latest_segment_end": "2026-12-01T19:04:32.120000+00:00",
+            "age_seconds": 4.3
           }
         }
       ]
@@ -13281,7 +13303,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -13290,8 +13312,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:33.659000+00:00",
-            "age_seconds": 2.7
+            "latest_segment_end": "2026-12-01T19:04:31.659000+00:00",
+            "age_seconds": 6.3
           }
         },
         {
@@ -13300,7 +13322,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -13309,8 +13331,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:51.659000+00:00",
-            "age_seconds": 3.7
+            "latest_segment_end": "2026-12-01T19:04:55.659000+00:00",
+            "age_seconds": 3.5
           }
         }
       ]
@@ -13343,8 +13365,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:32.481000+00:00",
-            "age_seconds": 3.9
+            "latest_segment_end": "2026-12-01T19:04:36.481000+00:00",
+            "age_seconds": 2.5
           }
         },
         {
@@ -13362,8 +13384,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:52.481000+00:00",
-            "age_seconds": 3.6
+            "latest_segment_end": "2026-12-01T19:04:58.481000+00:00",
+            "age_seconds": 1.7
           }
         }
       ]
@@ -13396,8 +13418,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:36.671000+00:00",
-            "age_seconds": 0.0
+            "latest_segment_end": "2026-12-01T19:04:40.671000+00:00",
+            "age_seconds": -0.7
           }
         },
         {
@@ -13415,8 +13437,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:36.671000+00:00",
-            "age_seconds": 0.0
+            "latest_segment_end": "2026-12-01T19:04:40.671000+00:00",
+            "age_seconds": -0.7
           }
         }
       ]
@@ -13449,8 +13471,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T21:48:59+01:00",
-            "age_seconds": 39.1
+            "latest_segment_end": "2026-12-01T20:04:03+01:00",
+            "age_seconds": 38.2
           }
         },
         {
@@ -13468,8 +13490,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T21:48:59+01:00",
-            "age_seconds": 39.1
+            "latest_segment_end": "2026-12-01T20:04:03+01:00",
+            "age_seconds": 38.2
           }
         }
       ]
@@ -13502,8 +13524,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T21:49:29+01:00",
-            "age_seconds": 9.3
+            "latest_segment_end": "2026-12-01T20:04:34+01:00",
+            "age_seconds": 7.6
           }
         },
         {
@@ -13521,8 +13543,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T21:49:29+01:00",
-            "age_seconds": 9.3
+            "latest_segment_end": "2026-12-01T20:04:34+01:00",
+            "age_seconds": 7.6
           }
         }
       ]
@@ -13555,8 +13577,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T21:49:33+01:00",
-            "age_seconds": 6.8
+            "latest_segment_end": "2026-12-01T20:04:33+01:00",
+            "age_seconds": 8.8
           }
         },
         {
@@ -13574,8 +13596,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T21:49:53+01:00",
-            "age_seconds": 3.5
+            "latest_segment_end": "2026-12-01T20:04:57+01:00",
+            "age_seconds": 3.9
           }
         }
       ]
@@ -13608,8 +13630,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:43:25.984000+00:00",
-            "age_seconds": 373.5
+            "latest_segment_end": "2026-12-01T18:58:25.984000+00:00",
+            "age_seconds": 376.1
           }
         },
         {
@@ -13627,8 +13649,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:43:25.984000+00:00",
-            "age_seconds": 373.5
+            "latest_segment_end": "2026-12-01T18:58:25.984000+00:00",
+            "age_seconds": 376.1
           }
         }
       ]
@@ -13652,7 +13674,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 199,
+            "frames": 200,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -13661,8 +13683,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:33.828000+00:00",
-            "age_seconds": 5.6
+            "latest_segment_end": "2026-12-01T19:04:41.745000+00:00",
+            "age_seconds": 0.4
           }
         },
         {
@@ -13671,7 +13693,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 199,
+            "frames": 200,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -13680,8 +13702,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:49.827000+00:00",
-            "age_seconds": 4.4
+            "latest_segment_end": "2026-12-01T19:04:57.743000+00:00",
+            "age_seconds": 0.5
           }
         }
       ]
@@ -13714,8 +13736,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T21:49:31+01:00",
-            "age_seconds": 8.7
+            "latest_segment_end": "2026-12-01T20:04:38+01:00",
+            "age_seconds": 5.1
           }
         },
         {
@@ -13733,8 +13755,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T21:49:31+01:00",
-            "age_seconds": 8.7
+            "latest_segment_end": "2026-12-01T20:04:38+01:00",
+            "age_seconds": 5.1
           }
         }
       ]
@@ -13758,7 +13780,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -13767,8 +13789,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:36.723000+00:00",
-            "age_seconds": 3.7
+            "latest_segment_end": "2026-12-01T19:04:38.629000+00:00",
+            "age_seconds": 4.5
           }
         },
         {
@@ -13777,7 +13799,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 100,
+            "frames": 99,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -13786,8 +13808,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:36.723000+00:00",
-            "age_seconds": 3.7
+            "latest_segment_end": "2026-12-01T19:04:38.629000+00:00",
+            "age_seconds": 4.5
           }
         }
       ]
@@ -13820,8 +13842,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T21:49:32+01:00",
-            "age_seconds": 8.9
+            "latest_segment_end": "2026-12-01T20:04:38+01:00",
+            "age_seconds": 5.2
           }
         },
         {
@@ -13839,8 +13861,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T21:49:52+01:00",
-            "age_seconds": 4.4
+            "latest_segment_end": "2026-12-01T20:04:54+01:00",
+            "age_seconds": 4.6
           }
         }
       ]
@@ -13873,8 +13895,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T21:49:36+01:00",
-            "age_seconds": 4.9
+            "latest_segment_end": "2026-12-01T20:04:37+01:00",
+            "age_seconds": 6.6
           }
         },
         {
@@ -13892,8 +13914,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T21:49:48+01:00",
-            "age_seconds": 6.2
+            "latest_segment_end": "2026-12-01T20:04:53+01:00",
+            "age_seconds": 5.4
           }
         }
       ]
@@ -13926,8 +13948,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T21:49:36+01:00",
-            "age_seconds": 5.8
+            "latest_segment_end": "2026-12-01T20:04:36+01:00",
+            "age_seconds": 7.7
           }
         },
         {
@@ -13945,8 +13967,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T21:49:48+01:00",
-            "age_seconds": 6.1
+            "latest_segment_end": "2026-12-01T20:04:52+01:00",
+            "age_seconds": 5.9
           }
         }
       ]
@@ -13970,7 +13992,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 119,
+            "frames": 120,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 426,
@@ -14003,7 +14025,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 115,
+            "frames": 114,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -14012,8 +14034,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:35.227852+00:00",
-            "age_seconds": 7.3
+            "latest_segment_end": "2026-12-01T19:04:41.114873+00:00",
+            "age_seconds": 4.3
           }
         }
       ]
@@ -14046,8 +14068,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:35.956000+00:00",
-            "age_seconds": 7.1
+            "latest_segment_end": "2026-12-01T19:04:41.956000+00:00",
+            "age_seconds": 4.0
           }
         }
       ]
@@ -14080,8 +14102,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:41.808000+00:00",
-            "age_seconds": 1.9
+            "latest_segment_end": "2026-12-01T19:04:45.808000+00:00",
+            "age_seconds": 0.4
           }
         }
       ]
@@ -14139,7 +14161,7 @@
           "reason": "Decoded video and available audio",
           "media": {
             "frames": 120,
-            "decoded_seconds": 4.0,
+            "decoded_seconds": 4.004,
             "video_codec": "h264",
             "width": 426,
             "height": 240,
@@ -14147,8 +14169,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:41.994266+00:00",
-            "age_seconds": 5.6
+            "latest_segment_end": "2026-12-01T19:04:48.020633+00:00",
+            "age_seconds": 2.7
           }
         }
       ]
@@ -14173,7 +14195,7 @@
           "reason": "Decoded video and available audio",
           "media": {
             "frames": 120,
-            "decoded_seconds": 4.004,
+            "decoded_seconds": 4.003,
             "video_codec": "h264",
             "width": 1280,
             "height": 720,
@@ -14181,8 +14203,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:42.837000+00:00",
-            "age_seconds": 5.4
+            "latest_segment_end": "2026-12-01T19:04:44.859000+00:00",
+            "age_seconds": 6.7
           }
         }
       ]
@@ -14215,8 +14237,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:47.180000+00:00",
-            "age_seconds": 2.0
+            "latest_segment_end": "2026-12-01T19:04:51.180000+00:00",
+            "age_seconds": 1.7
           }
         }
       ]
@@ -14428,8 +14450,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:47.984000+00:00",
-            "age_seconds": 4.8
+            "latest_segment_end": "2026-12-01T19:04:53.984000+00:00",
+            "age_seconds": 2.5
           }
         }
       ]
@@ -14453,7 +14475,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 198,
+            "frames": 200,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1920,
@@ -14462,8 +14484,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:50.248000+00:00",
-            "age_seconds": 2.4
+            "latest_segment_end": "2026-12-01T19:04:53.949000+00:00",
+            "age_seconds": 2.2
           }
         }
       ]
@@ -14566,8 +14588,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:51:30.738300+00:00",
-            "age_seconds": -95.0
+            "latest_segment_end": "2026-12-01T19:06:35.058300+00:00",
+            "age_seconds": -95.6
           }
         }
       ]
@@ -14591,7 +14613,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 200,
+            "frames": 198,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 1280,
@@ -14633,8 +14655,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:53.399000+00:00",
-            "age_seconds": 2.7
+            "latest_segment_end": "2026-12-01T19:04:55.300000+00:00",
+            "age_seconds": 4.7
           }
         }
       ]
@@ -14688,8 +14710,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:52:37.554299+00:00",
-            "age_seconds": -160.1
+            "latest_segment_end": "2026-12-01T19:07:41.874299+00:00",
+            "age_seconds": -160.5
           }
         }
       ]
@@ -14722,8 +14744,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:49:53+00:00",
-            "age_seconds": 6.6
+            "latest_segment_end": "2026-12-01T19:04:57+00:00",
+            "age_seconds": 6.0
           }
         }
       ]
@@ -14985,8 +15007,8 @@
           },
           "freshness": {
             "status": "recent",
-            "latest_segment_end": "2026-11-30T20:50:21.918666+00:00",
-            "age_seconds": 4.4
+            "latest_segment_end": "2026-12-01T19:05:21.918666+00:00",
+            "age_seconds": 8.1
           }
         }
       ]
@@ -15005,7 +15027,7 @@
           "status": "video_decoded",
           "reason": "Decoded video and available audio",
           "media": {
-            "frames": 97,
+            "frames": 95,
             "decoded_seconds": 4.0,
             "video_codec": "h264",
             "width": 832,
@@ -15018,79 +15040,7 @@
           }
         }
       ]
-    },
-    {
-      "channel": "id:sozcutv.tr",
-      "name": "Sözcü TV",
-      "status": "video_decoded",
-      "checked_at": "2026-12-01T07:15:25.255781+00:00",
-      "selected_url": "https://mehmet-oner.github.io/iptvs/streams/sozcu-1080.m3u8",
-      "selected_source": "Sözcü TV — official YouTube live",
-      "selected_streams": [
-        {
-          "url": "https://mehmet-oner.github.io/iptvs/streams/sozcu-1080.m3u8",
-          "source": "Sözcü TV — official YouTube live"
-        },
-        {
-          "url": "https://mehmet-oner.github.io/iptvs/streams/sozcu-720.m3u8",
-          "source": "Sözcü TV — official YouTube live"
-        }
-      ],
-      "candidates": [
-        {
-          "source": "Sözcü TV — official YouTube live",
-          "url": "https://mehmet-oner.github.io/iptvs/streams/sozcu-1080.m3u8",
-          "status": "video_decoded",
-          "reason": "Decoded video and available audio",
-          "media": {
-            "frames": 120,
-            "decoded_seconds": 4.0,
-            "video_codec": "h264",
-            "width": 1920,
-            "height": 1080,
-            "audio_codec": "aac"
-          },
-          "freshness": {
-            "status": "recent",
-            "latest_segment_end": "2026-12-01T07:15:05.466000+00:00",
-            "age_seconds": 3.0,
-            "progress": {
-              "status": "advancing",
-              "observation_seconds": 7.5,
-              "initial_sequence": 4587733,
-              "final_sequence": 4587734
-            }
-          }
-        },
-        {
-          "source": "Sözcü TV — official YouTube live",
-          "url": "https://mehmet-oner.github.io/iptvs/streams/sozcu-720.m3u8",
-          "status": "video_decoded",
-          "reason": "Decoded video and available audio",
-          "media": {
-            "frames": 120,
-            "decoded_seconds": 4.0,
-            "video_codec": "h264",
-            "width": 1280,
-            "height": 720,
-            "audio_codec": "aac"
-          },
-          "freshness": {
-            "status": "recent",
-            "latest_segment_end": "2026-12-01T07:15:10.466000+00:00",
-            "age_seconds": 6.6,
-            "progress": {
-              "status": "advancing",
-              "observation_seconds": 7.5,
-              "initial_sequence": 4587734,
-              "final_sequence": 4587736
-            }
-          }
-        }
-      ]
     }
   ],
-  "missing_required_channels": [],
-  "last_channel_refresh_at": "2026-12-01T07:15:25.255781+00:00",
-  "refresh_note": "Only Sözcü was checked at last_channel_refresh_at. Other evidence dates remain checked_at or the per-channel checked_at."
+  "missing_required_channels": []
 }
