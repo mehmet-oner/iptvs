@@ -172,6 +172,11 @@ stable URL that IPTV Smarters can reuse.
 - **TV8:** on September 23 its [official live page](https://www.tv8.com.tr/canli-yayin)
   exposed a broadcaster CDN URL that decoded H.264 1080p video and AAC audio.
   It is now preferred over the catalog entry, with both grouped under `TV8.tr`.
+- **Koza TV:** the [official live page](https://www.kozatv.com.tr/canli) embeds
+  its YouTube broadcast. The builder discovers that embed and stages a 720p
+  audio-inclusive master on each rebuild. Its YouTube DVR playlist includes
+  about an hour of history, so validation reads through to the live edge.
+  Koza TV and TV8 are required channels.
 - **TV42:** on October 4 the [official website](https://www.tv42.com.tr/)
   published a working HLS endpoint while the older catalog URL timed out. It
   decoded H.264 480p video and AAC audio, with recent program timestamps and an
@@ -258,7 +263,9 @@ Legacy TRT Spor 2 entries are removed in favor of TRT Spor Yıldız to prevent d
 
 A source can be a playlist, `"type": "stream"`, or `"type": "youtube"`.
 YouTube sources read the official live-page embed and generate configured
-`heights` at `publish_base`, using the repository `streams/` directory. Playlist sources support
+`heights` at `publish_base`, using the repository `streams/` directory.
+Set `master_prefix` for additional channels so they get distinct master filenames.
+Playlist sources support
 `include_groups`, canonical `include_ids`, `exclude_ids`, `exclude_url_patterns`,
 `exclude_name_patterns` and `id_aliases`. Aliases are applied before filtering.
 `playlist_defaults` supplies shared filters; source exclusion lists are added to
@@ -267,6 +274,6 @@ bulk-playlist filters. Use `"enabled": false` to disable any source.
 
 The builder preserves channel metadata and supplied player headers. HTTP source
 fetches support gzip. It reports malformed entries and failed sources. Required
-channel IDs are publication guards: if Sözcü or CNN Türk cannot be retained, or
-if no entries survive, the run fails and leaves the prior playlist unchanged.
+channel IDs are publication guards. If any channel listed in `required_channels`
+cannot be retained, or if no entries survive, the run fails and leaves the prior playlist unchanged.
 The report is still written with the failure reasons. Files are replaced atomically.

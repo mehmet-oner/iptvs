@@ -209,11 +209,20 @@ def check_stream(url, headers, timeout, depth=0, seen=None):
     raise ValueError('Response is not HLS or recognizable direct audio/video')
 
 
+def fetch_hls_manifest(url, headers, timeout):
+    # YouTube DVR media playlists can include thousands of long segment URLs.
+    limit = 16 * 1024 * 1024
+    body, resolved, _ = fetch(url, headers, timeout, limit + 1)
+    if len(body) > limit:
+        raise ValueError('HLS manifest exceeds the 16 MiB validation limit')
+    return body, resolved
+
+
 def inspect_hls_freshness(url, headers, timeout, depth=0):
     """Reject clearly stale dated HLS windows; undated streams remain unknown."""
     if depth > 4:
         raise ValueError('Manifest nesting limit')
-    body, resolved, _ = fetch(url, headers, timeout, 262144)
+    body, resolved = fetch_hls_manifest(url, headers, timeout)
     if not body.lstrip(b'\xef\xbb\xbf \r\n\t').startswith(b'#EXTM3U'):
         return {'status': 'unknown', 'reason': 'No HLS program timestamps'}
     lines = [line.strip() for line in body.decode('utf-8-sig').splitlines() if line.strip()]
@@ -249,7 +258,7 @@ def inspect_hls_progress(url, headers, timeout, depth=0):
     """Observe a moving HLS window; a decodable frozen window is not live."""
     if depth > 4:
         raise ValueError('Manifest nesting limit')
-    body, resolved, _ = fetch(url, headers, timeout, 262144)
+    body, resolved = fetch_hls_manifest(url, headers, timeout)
     lines = body.decode('utf-8-sig').splitlines()
     if not body.lstrip(b'\xef\xbb\xbf \r\n\t').startswith(b'#EXTM3U'):
         raise ValueError('Live progress check requires HLS')
@@ -279,7 +288,7 @@ def inspect_hls_progress(url, headers, timeout, depth=0):
     interval = max(3, target_seconds * 1.5)
     for attempt in range(2):
         time.sleep(interval)
-        current_body, _, _ = fetch(resolved, {**headers, 'Cache-Control': 'no-cache'}, timeout, 262144)
+        current_body, _ = fetch_hls_manifest(resolved, {**headers, 'Cache-Control': 'no-cache'}, timeout)
         current = window(current_body)
         sequence_advanced = initial[0] is not None and current[0] is not None and current[0] > initial[0]
         if sequence_advanced or (current[1] != initial[1] and (initial[0] is None or current[0] is None)):

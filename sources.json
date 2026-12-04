@@ -15,6 +15,20 @@
       "notes": "Read current video ID from broadcaster page on each refresh. Generate audio-inclusive H.264 1080p and 720p HLS masters; signed URLs expire after roughly six hours. Hourly refresh is required. Both qualities share the same official broadcast, not independent providers."
     },
     {
+      "name": "Koza TV — official YouTube live",
+      "type": "youtube",
+      "url": "https://www.kozatv.com.tr/canli",
+      "channel_name": "Koza TV",
+      "tvg_id": "KozaTV.tr",
+      "group": "News",
+      "heights": [
+        720
+      ],
+      "master_prefix": "koza",
+      "publish_base": "https://mehmet-oner.github.io/iptvs/streams",
+      "notes": "Discover the current YouTube embed on the official live page for each rebuild and refresh the audio-inclusive H.264 HLS master; the signed URLs expire in approximately six hours."
+    },
+    {
       "name": "Number1 Dance — broadcaster CDN",
       "type": "stream",
       "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8",
@@ -541,7 +555,9 @@
   ],
   "required_channels": [
     "SozcuTV.tr",
-    "CNNTurk.tr"
+    "CNNTurk.tr",
+    "TV8.tr",
+    "KozaTV.tr"
   ],
   "playlist_defaults": {
     "exclude_ids": [
@@ -615,7 +631,9 @@
     "QVCUK.uk",
     "QVCBeautyUK.uk",
     "QVCExtraUK.uk",
-    "QVCStyleUK.uk"
+    "QVCStyleUK.uk",
+    "TV8.tr",
+    "KozaTV.tr"
   ],
   "max_streams_per_channel": {
     "SozcuTV.tr": 2

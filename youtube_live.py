@@ -48,7 +48,7 @@ atexit.register(close_staging)
 def load_youtube_source(source, timeout):
     from build_playlist import BASE, Entry, fetch
     page, _, _ = fetch(source['url'], {'User-Agent': 'Mozilla/5.0'}, timeout, 2000000)
-    match = re.search(r'(?:youtube\.com/embed/|youtu\.be/)([\w-]{11})', page.decode('utf-8', 'replace'))
+    match = re.search(r'(?:youtube(?:-nocookie)?\.com/embed/|youtu\.be/)([\w-]{11})', page.decode('utf-8', 'replace'))
     if not match:
         raise ValueError('Official page has no YouTube embed; refusing to guess a live video')
     video_id = match.group(1)
@@ -75,7 +75,7 @@ def load_youtube_source(source, timeout):
     threading.Thread(target=server.serve_forever, daemon=True).start()
     entries = []
     for height in source.get('heights', [1080, 720]):
-        filename = f'sozcu-{height}.m3u8'
+        filename = f'{source.get("master_prefix", "sozcu")}-{height}.m3u8'
         content = filter_master(master.decode('utf-8-sig'), height)
         Path(directory.name, filename).write_text(content, encoding='utf-8')
         public_url = source['publish_base'].rstrip('/') + '/' + filename
