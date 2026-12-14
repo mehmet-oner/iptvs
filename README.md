@@ -171,7 +171,11 @@ stable URL that IPTV Smarters can reuse.
   permanent shutdown.
 - **TV8:** on September 23 its [official live page](https://www.tv8.com.tr/canli-yayin)
   exposed a broadcaster CDN URL that decoded H.264 1080p video and AAC audio.
-  It is now preferred over the catalog entry, with both grouped under `TV8.tr`.
+  The builder tries that source first. On December 14 the official CDN failed
+  to decode and the catalog stream timed out. The [Canlitv player](https://canlitv.com/tv8-izle-4)
+  supplied a community relay with an advancing HLS window and decodable H.264
+  1080p video and AAC audio. Its HLS playlist exposes no program timestamps,
+  and the provider key may change. All candidates share `TV8.tr`.
 - **Koza TV:** the [official live page](https://www.kozatv.com.tr/canli) embeds
   its YouTube broadcast. The builder discovers that embed and stages a 720p
   audio-inclusive master on each rebuild. Its YouTube DVR playlist includes

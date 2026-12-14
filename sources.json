@@ -119,6 +119,16 @@
       "notes": "Read from official live page and decoded H.264 1080p video with AAC audio on 2026-09-23; validate on every rebuild."
     },
     {
+      "name": "TV8 — Canlitv player relay",
+      "type": "stream",
+      "url": "https://yayin2.canlitv.fun/live/tv-8.stream/playlist.m3u8?hash=d64ebf2e8a872d8393f8d8ab87777ed4",
+      "channel_name": "TV8",
+      "tvg_id": "TV8.tr",
+      "group": "Turkey",
+      "website": "https://canlitv.com/tv8-izle-4",
+      "notes": "Community relay found in the public TV8 player iframe on 2026-12-14 after the official CDN stopped decoding and the catalog fallback timed out. Repeated player requests agreed. The advancing HLS window decoded H.264 1080p video and AAC audio. The media playlist exposes no program timestamps and the URL shows no explicit expiry. The provider key may change. Validate playback and live progression on each rebuild."
+    },
+    {
       "name": "Halk TV official",
       "type": "stream",
       "url": "https://halktv.daioncdn.net/halktv/halktv.m3u8?app=c86957d3-74a7-44da-9ad2-dc358c769609&ce=3",
