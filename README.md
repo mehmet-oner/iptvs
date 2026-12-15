@@ -96,6 +96,11 @@ requires a subscription for channel viewing, and [Tivibu packages](https://www.t
 promote FX as subscription content. A public catalog or geo label does not
 establish a free broadcaster stream. Source-labelled geo entries were not probed.
 
+On 2026-12-15, the Turkish-language catalog added an OSN relay for
+Investigation Discovery. The shared URL filter excludes that relay.
+The [e& UAE channel list](https://www.eand.ae/en/c/home/plans/details/channel-list/neo-fusion-5g.html)
+lists Discovery ID Xtra HD in the OSN add-on.
+
 On 2026-10-26, the identifier-less `NOW TV` row from IPTV-TR was excluded.
 The shared `NOW.tr` → `NOWTV.tr` alias merges identified rows across
 iptv-org, IPTV Nexus and discevisita. Their master and direct 720p variant
