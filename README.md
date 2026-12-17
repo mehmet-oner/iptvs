@@ -101,6 +101,12 @@ Investigation Discovery. The shared URL filter excludes that relay.
 The [e& UAE channel list](https://www.eand.ae/en/c/home/plans/details/channel-list/neo-fusion-5g.html)
 lists Discovery ID Xtra HD in the OSN add-on.
 
+On 2026-12-17, the shared URL filter was extended to cover the OSN Yahala,
+OSN Yahala Bil Arabi, and beIN Cartoonito MENA relays introduced by the
+catalogs. The channels appear in the providers' lineups.
+[OSNtv Connect](https://corporate.osn.com/en-ae/tv-packages/osntv-connect)
+and [beIN MENA channel list](https://assets.bein.com/mena/sites/4/2026/12/DEC_AR_TO_EN.pdf#page=16).
+
 On 2026-10-26, the identifier-less `NOW TV` row from IPTV-TR was excluded.
 The shared `NOW.tr` → `NOWTV.tr` alias merges identified rows across
 iptv-org, IPTV Nexus and discevisita. Their master and direct 720p variant
